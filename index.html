@@ -1,944 +1,731 @@
 <!DOCTYPE html>
 <html lang="mr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>इयत्ता 7 वी प्रथम भाषा मराठी - संकलित मूल्यमापन (SA-2) प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>इयत्ता 7वी मराठी (प्रथम भाषा) SA-2 प्रश्नपत्रिका जनरेटर - SmartGuruji</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
-    /* ============================================================
-       SCOPED STYLES — GITHUB PAGES & WEBSITE EMBEDDING READY
-       Root ID: #sg_sa2_sci7_root | Prefix: .sg_sa2_
-       ============================================================ */
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #f1f5f9;
+    /* =====================================================================
+       SCOPED STYLES FOR #sg_sa2_sci7_root (SmartGuruji SA-2 Marathi Class 7)
+       ===================================================================== */
+    #sg_sa2_sci7_root {
+      font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      font-size: 1.2rem;
+      line-height: 1.6;
       color: #1e293b;
-      font-family: 'Noto Sans Devanagari', 'Segoe UI', Roboto, sans-serif;
-    }
-
-    #sg_sa2_sci7_root,
-    #sg_sa2_sci7_root * {
+      background: #f1f5f9;
+      margin: 0;
+      padding: 14px 10px 32px;
       box-sizing: border-box;
     }
 
-    #sg_sa2_sci7_root {
-      font-family: 'Noto Sans Devanagari', 'Segoe UI', Roboto, sans-serif;
-      font-size: 1.2rem;
-      line-height: 1.75;
-      color: #1e293b;
-      background-color: #f1f5f9;
-      margin: 0;
-      padding: 14px;
-      width: 100%;
+    #sg_sa2_sci7_root *,
+    #sg_sa2_sci7_root *::before,
+    #sg_sa2_sci7_root *::after {
+      box-sizing: border-box;
     }
 
     .sg_sa2_container {
-      max-width: 1040px;
+      max-width: 980px;
       margin: 0 auto;
     }
 
-    /* Hero Banner */
-    .sg_sa2_hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+    /* Marathi Intro Card */
+    .sg_sa2_intro_card {
+      background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%);
       color: #ffffff;
-      border-radius: 14px;
-      padding: 24px 22px;
-      margin-bottom: 18px;
-      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.2);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 22px rgba(15, 118, 110, 0.18);
     }
 
-    .sg_sa2_hero_badge {
-      display: inline-block;
-      background-color: #fde047;
-      color: #0f172a;
-      font-weight: 800;
-      font-size: 1.2rem;
-      padding: 4px 14px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-
-    .sg_sa2_hero_title {
+    .sg_sa2_intro_title {
       margin: 0 0 8px 0;
-      font-size: 1.65rem;
+      font-size: 1.55rem;
       font-weight: 800;
       line-height: 1.35;
       color: #ffffff;
     }
 
-    .sg_sa2_hero_sub {
-      margin: 0;
+    .sg_sa2_intro_desc {
+      margin: 0 0 12px 0;
       font-size: 1.2rem;
-      color: #e2e8f0;
-      font-weight: 500;
+      color: #f0fdfa;
     }
 
-    /* Intro Description Card */
-    .sg_sa2_desc_card {
-      background-color: #ffffff;
-      border-left: 5px solid #2563eb;
-      border-radius: 10px;
-      padding: 18px 20px;
-      margin-bottom: 16px;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
-      font-size: 1.2rem;
-      color: #1e293b;
-    }
-
-    .sg_sa2_desc_title {
-      margin: 0 0 8px 0;
-      font-size: 1.3rem;
-      font-weight: 800;
-      color: #1e3a8a;
-    }
-
-    .sg_sa2_desc_list {
-      margin: 8px 0 0 0;
-      padding-left: 22px;
-    }
-
-    .sg_sa2_desc_list li {
-      margin-bottom: 4px;
-    }
-
-    /* Callouts */
-    .sg_sa2_callout_green {
-      background-color: #ecfdf5;
-      border-left: 5px solid #059669;
-      color: #065f46;
-      padding: 14px 18px;
-      border-radius: 8px;
-      margin-bottom: 14px;
-      font-size: 1.2rem;
-    }
-
-    .sg_sa2_callout_amber {
-      background-color: #fffbeb;
-      border-left: 5px solid #d97706;
-      color: #92400e;
-      padding: 14px 18px;
-      border-radius: 8px;
-      margin-bottom: 18px;
-      font-size: 1.2rem;
-    }
-
-    /* Cards */
-    .sg_sa2_card {
-      background: #ffffff;
-      border-radius: 12px;
-      border-top: 4px solid #f59e0b;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
-      padding: 20px 22px;
-      margin-bottom: 18px;
-    }
-
-    .sg_sa2_sec_header {
-      background: linear-gradient(90deg, #7c3aed 0%, #4f46e5 100%);
-      color: #ffffff;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 1.2rem;
-      font-weight: 700;
-      margin: 0 0 16px 0;
+    .sg_sa2_intro_badges {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
       gap: 8px;
     }
 
-    /* Form Grid */
-    .sg_sa2_grid {
+    .sg_sa2_badge {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    /* Control Panel */
+    .sg_sa2_panel {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+
+    .sg_sa2_section_label {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 10px 0;
+    }
+
+    /* Marks Tabs */
+    .sg_sa2_marks_tabs {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .sg_sa2_mark_btn {
+      font-family: inherit;
+      font-size: 1.2rem;
+      font-weight: 700;
+      padding: 12px 10px;
+      border: none;
+      border-radius: 12px;
+      background: #e2e8f0;
+      color: #334155;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .sg_sa2_mark_btn small {
+      display: block;
+      font-size: 1rem;
+      font-weight: 600;
+      opacity: 0.9;
+      margin-top: 2px;
+    }
+
+    .sg_sa2_mark_btn.sg_sa2_active {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
+    }
+
+    /* Editable Header Inputs */
+    .sg_sa2_form_grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
     }
 
     .sg_sa2_field {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 4px;
     }
 
-    .sg_sa2_label {
-      font-size: 1.2rem;
+    .sg_sa2_field label {
+      font-size: 1.1rem;
       font-weight: 700;
       color: #334155;
     }
 
-    .sg_sa2_input {
-      width: 100%;
-      padding: 10px 14px;
-      font-size: 1.2rem;
-      font-family: inherit;
-      border: 2px solid #cbd5e1;
-      border-radius: 8px;
-      color: #0f172a;
-      background-color: #f8fafc;
-    }
-
-    .sg_sa2_input:focus {
-      outline: none;
-      border-color: #4f46e5;
-      background-color: #ffffff;
-      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
-    }
-
-    /* Marks Selector Tabs (30 / 40 / 50) */
-    .sg_sa2_marks_bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-top: 16px;
-      padding-top: 16px;
-      border-top: 1px dashed #cbd5e1;
-    }
-
-    .sg_sa2_marks_label {
-      font-weight: 700;
-      color: #0f172a;
-      font-size: 1.2rem;
-    }
-
-    .sg_sa2_marks_btn {
-      padding: 10px 18px;
-      border: 2px solid #cbd5e1;
-      background-color: #f8fafc;
-      color: #334155;
+    .sg_sa2_field input {
       font-family: inherit;
       font-size: 1.2rem;
-      font-weight: 700;
+      padding: 8px 12px;
       border-radius: 10px;
-      cursor: pointer;
-      transition: all 0.2s ease;
+      border: 1.5px solid #cbd5e1;
+      background: #f8fafc;
+      color: #0f172a;
+      outline: none;
     }
 
-    .sg_sa2_marks_btn:hover {
-      border-color: #4f46e5;
-      color: #4f46e5;
+    .sg_sa2_field input:focus {
+      border-color: #2563eb;
+      background: #ffffff;
     }
 
-    .sg_sa2_marks_btn.sg_sa2_active {
-      background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
-      color: #ffffff;
-      border-color: #0f766e;
-      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.3);
-    }
-
-    /* Action Buttons */
+    /* Action Buttons (No Emojis) */
     .sg_sa2_actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-top: 18px;
+      margin-bottom: 16px;
     }
 
-    .sg_sa2_btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 22px;
-      border: none;
-      border-radius: 10px;
+    .sg_sa2_btn_primary,
+    .sg_sa2_btn_print {
       font-family: inherit;
       font-size: 1.2rem;
       font-weight: 700;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 12px;
       cursor: pointer;
+      color: #ffffff;
       transition: transform 0.15s ease, box-shadow 0.2s ease;
-    }
-
-    .sg_sa2_btn:active {
-      transform: scale(0.98);
+      flex: 1 1 220px;
     }
 
     .sg_sa2_btn_primary {
-      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-      color: #ffffff;
-      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+      background: linear-gradient(135deg, #059669, #047857);
+      box-shadow: 0 6px 14px rgba(5, 150, 105, 0.25);
     }
 
     .sg_sa2_btn_print {
-      background: linear-gradient(135deg, #059669 0%, #047857 100%);
-      color: #ffffff;
-      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35);
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      box-shadow: 0 6px 14px rgba(220, 38, 38, 0.25);
     }
 
-    /* Mode Tabs */
-    .sg_sa2_tabs {
+    .sg_sa2_btn_primary:hover,
+    .sg_sa2_btn_print:hover {
+      transform: translateY(-1px);
+    }
+
+    /* View Tabs */
+    .sg_sa2_view_tabs {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 10px;
-      margin-bottom: 18px;
     }
 
     .sg_sa2_tab_btn {
-      padding: 13px 16px;
-      background-color: #ffffff;
-      color: #334155;
-      border: 2px solid #cbd5e1;
-      border-radius: 10px;
       font-family: inherit;
       font-size: 1.2rem;
       font-weight: 700;
+      padding: 11px 12px;
+      border: none;
+      border-radius: 10px;
+      background: #f1f5f9;
+      color: #334155;
       cursor: pointer;
       transition: all 0.2s ease;
-      text-align: center;
-    }
-
-    .sg_sa2_tab_btn:hover {
-      border-color: #4f46e5;
-      color: #4f46e5;
     }
 
     .sg_sa2_tab_btn.sg_sa2_active {
-      background: linear-gradient(90deg, #7c3aed 0%, #4f46e5 100%);
+      background: #7c3aed;
       color: #ffffff;
-      border-color: #4f46e5;
-      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3);
+      box-shadow: 0 4px 12px rgba(124, 58, 237, 0.28);
     }
 
-    /* Paper Preview Sheet (Screen) */
-    .sg_sa2_paper_sheet {
+    /* Printable Paper Preview Surface */
+    .sg_sa2_paper_wrap {
       background: #ffffff;
-      border: 2px solid #1e293b;
-      border-radius: 8px;
-      padding: 24px 26px 40px 26px;
-      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.12);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
       position: relative;
       color: #000000;
-      margin-bottom: 24px;
     }
 
-    .sg_sa2_watermark_screen {
-      position: absolute;
-      bottom: 8px;
-      right: 14px;
-      font-family: Arial, sans-serif;
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: #64748b;
-      letter-spacing: 0.5px;
-      pointer-events: none;
-      user-select: none;
-    }
-
-    /* Exam Header Box */
-    .sg_sa2_exam_header {
-      border: 2px solid #000000;
-      padding: 12px 14px;
-      margin-bottom: 14px;
+    .sg_sa2_paper_header {
       text-align: center;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
     }
 
     .sg_sa2_school_title {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       font-weight: 800;
-      margin: 0 0 4px 0;
+      margin: 0 0 3px 0;
       color: #000000;
     }
 
-    .sg_sa2_exam_title {
-      font-size: 1.22rem;
+    .sg_sa2_exam_subtitle {
+      font-size: 1.25rem;
       font-weight: 700;
       margin: 0 0 6px 0;
-      color: #000000;
+      color: #111827;
     }
 
-    .sg_sa2_meta_row {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-      border-top: 1.5px solid #000000;
+    .sg_sa2_meta_grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px 12px;
+      text-align: left;
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-top: 6px;
       padding-top: 6px;
-      margin-top: 6px;
-      font-size: 1.2rem;
-      font-weight: 600;
-      text-align: left;
+      border-top: 1px dashed #64748b;
     }
 
-    .sg_sa2_student_row {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
+    .sg_sa2_student_info {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
       gap: 10px;
-      border-top: 1px dashed #334155;
-      padding-top: 8px;
-      margin-top: 6px;
-      font-size: 1.2rem;
+      margin-top: 8px;
+      padding: 7px 10px;
+      background: #f8fafc;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      font-size: 1.15rem;
       font-weight: 600;
       text-align: left;
     }
 
-    /* Question Sections */
-    .sg_sa2_q_section {
-      margin-bottom: 14px;
+    .sg_sa2_instructions {
+      font-size: 1.1rem;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin: 8px 0 12px 0;
     }
 
-    .sg_sa2_q_sec_title {
+    .sg_sa2_instructions strong {
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    .sg_sa2_section_head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       gap: 10px;
-      border-bottom: 2px solid #000000;
-      padding-bottom: 3px;
-      margin: 12px 0 8px 0;
+      background: #f1f5f9;
+      padding: 6px 12px;
+      border-left: 4px solid #1e293b;
+      margin: 14px 0 9px 0;
       font-size: 1.2rem;
       font-weight: 800;
       color: #000000;
     }
 
-    .sg_sa2_q_sec_marks {
+    .sg_sa2_sec_marks {
       white-space: nowrap;
-      font-weight: 800;
+      font-size: 1.15rem;
     }
 
-    .sg_sa2_q_block {
+    .sg_sa2_q_item {
       margin-bottom: 11px;
-      page-break-inside: avoid;
       break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .sg_sa2_q_text {
       font-size: 1.2rem;
-      font-weight: 500;
+      font-weight: 600;
       margin: 0 0 4px 0;
       color: #000000;
     }
 
-    .sg_sa2_q_num {
-      font-weight: 800;
-      margin-right: 4px;
-    }
-
     .sg_sa2_passage_box {
-      border: 1px solid #334155;
-      background-color: #f8fafc;
-      padding: 10px 14px;
-      border-radius: 6px;
-      margin: 6px 0 8px 18px;
-      font-size: 1.15rem;
-      line-height: 1.65;
-    }
-
-    /* Inline SVG Diagram Box */
-    .sg_sa2_svg_wrap {
-      margin: 8px 0 8px 20px;
-      padding: 8px;
+      margin: 5px 0 6px 18px;
+      padding: 8px 12px;
+      background: #f8fafc;
       border: 1px solid #94a3b8;
       border-radius: 6px;
-      background-color: #ffffff;
-      display: inline-block;
-      max-width: 100%;
+      font-size: 1.15rem;
+      line-height: 1.5;
     }
 
-    .sg_sa2_svg_wrap svg {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    /* MCQ Grid */
-    .sg_sa2_mcq_grid {
+    .sg_sa2_options_grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 4px 16px;
       padding-left: 22px;
+      font-size: 1.18rem;
       margin-top: 3px;
-      font-size: 1.2rem;
     }
 
-    /* Answer Writing Lines */
-    .sg_sa2_ans_mcq_line {
-      margin: 6px 0 8px 22px;
-      font-size: 1.2rem;
+    .sg_sa2_svg_box {
+      margin: 6px 0 6px 18px;
+      max-width: 460px;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      padding: 6px;
+      background: #ffffff;
+    }
+
+    .sg_sa2_svg_box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Writing Lines for Question Cum Answer Sheet */
+    .sg_sa2_lines_wrap {
+      margin: 3px 0 5px 18px;
+    }
+
+    .sg_sa2_ans_line {
+      height: 29px;
+      border-bottom: 1px dotted #334155;
+      width: 100%;
+    }
+
+    .sg_sa2_ans_inline {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      margin: 3px 0 4px 18px;
+      font-size: 1.15rem;
       font-weight: 600;
     }
 
-    .sg_sa2_ans_lines_box {
-      margin: 4px 0 10px 18px;
+    .sg_sa2_ans_inline span {
+      white-space: nowrap;
     }
 
-    .sg_sa2_ruled_line {
-      height: 36px;
-      border-bottom: 1.2px dotted #334155;
-      width: 100%;
+    .sg_sa2_ans_inline_rule {
+      flex: 1;
+      border-bottom: 1px dotted #334155;
+      height: 21px;
     }
 
     /* Answer Key Styling */
     .sg_sa2_ak_item {
-      margin-bottom: 9px;
-      padding-bottom: 6px;
-      border-bottom: 1px dashed #cbd5e1;
-      page-break-inside: avoid;
+      padding: 8px 12px;
+      margin-bottom: 8px;
+      background: #f8fafc;
+      border-left: 4px solid #059669;
+      border-radius: 6px;
+      font-size: 1.2rem;
       break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .sg_sa2_ak_q {
       font-weight: 700;
       color: #0f172a;
-      margin-bottom: 2px;
-      font-size: 1.2rem;
+      margin-bottom: 3px;
     }
 
     .sg_sa2_ak_a {
-      color: #000000;
-      padding-left: 16px;
-      font-size: 1.2rem;
+      color: #065f46;
+      font-weight: 600;
     }
 
-    /* Responsive Tables */
+    /* Blueprint Responsive Tables */
     .sg_sa2_table_wrap {
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
-      margin: 10px 0 18px 0;
+      margin-bottom: 16px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
     }
 
     .sg_sa2_table {
       width: 100%;
-      min-width: 560px;
       border-collapse: collapse;
-      font-size: 1.2rem;
+      min-width: 520px;
+      font-size: 1.15rem;
       background: #ffffff;
     }
 
+    .sg_sa2_table th,
+    .sg_sa2_table td {
+      border: 1px solid #cbd5e1;
+      padding: 7px 10px;
+      text-align: left;
+    }
+
     .sg_sa2_table th {
-      background-color: #0f766e;
+      background: #1e293b;
       color: #ffffff;
       font-weight: 700;
-      padding: 8px 10px;
-      border: 1.5px solid #0f172a;
-      text-align: center;
     }
 
-    .sg_sa2_table td {
-      padding: 7px 10px;
-      border: 1px solid #334155;
-      text-align: center;
-      color: #000000;
-    }
-
-    .sg_sa2_table td.sg_sa2_td_left {
-      text-align: left;
-      font-weight: 600;
+    .sg_sa2_table tr:nth-child(even) td {
+      background: #f8fafc;
     }
 
     .sg_sa2_table tr.sg_sa2_total_row td {
+      background: #e2e8f0;
       font-weight: 800;
-      background-color: #e2e8f0;
-      border-top: 2px solid #000000;
-      color: #000000;
-    }
-
-    .sg_sa2_bp_heading {
-      font-size: 1.2rem;
-      font-weight: 800;
-      margin: 14px 0 8px 0;
       color: #0f172a;
-      border-left: 4px solid #0f766e;
-      padding-left: 10px;
     }
 
-    /* Interlinks Section (Bottom — Web Only) */
+    .sg_sa2_bp_title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 12px 0 7px 0;
+    }
+
+    .sg_sa2_watermark_preview {
+      text-align: right;
+      font-size: 0.95rem;
+      color: #94a3b8;
+      margin-top: 14px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* Interlinks Footer Card */
     .sg_sa2_links_card {
-      background-color: #ffffff;
-      border-radius: 12px;
-      border-top: 4px solid #0f766e;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+      background: #ffffff;
+      border-radius: 16px;
       padding: 20px 22px;
       margin-top: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
     }
 
     .sg_sa2_links_title {
-      background: linear-gradient(90deg, #0f766e 0%, #0d9488 100%);
-      color: #ffffff;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 1.25rem;
+      font-size: 1.3rem;
       font-weight: 800;
-      margin: 0 0 14px 0;
+      color: #0f766e;
+      margin: 0 0 12px 0;
     }
 
-    .sg_sa2_links_list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
+    .sg_sa2_links_grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 10px;
     }
 
-    .sg_sa2_links_list li a {
+    .sg_sa2_link_item {
       display: block;
-      background-color: #f8fafc;
-      border-left: 4px solid #2563eb;
-      padding: 12px 14px;
-      border-radius: 8px;
       text-decoration: none;
-      color: #1e3a8a;
-      font-weight: 700;
+      background: #f0f9ff;
+      color: #0369a1;
+      padding: 11px 14px;
+      border-radius: 10px;
       font-size: 1.15rem;
-      transition: background-color 0.2s, transform 0.15s;
+      font-weight: 700;
+      transition: background 0.2s ease, transform 0.15s ease;
     }
 
-    .sg_sa2_links_list li a:hover {
-      background-color: #eff6ff;
-      transform: translateX(3px);
+    .sg_sa2_link_item:hover {
+      background: #e0f2fe;
+      transform: translateY(-1px);
     }
 
-    .sg_sa2_links_sub {
+    .sg_sa2_link_sub {
       display: block;
       font-size: 1rem;
-      font-weight: 500;
+      font-weight: 600;
       color: #475569;
       margin-top: 2px;
     }
 
-    .sg_sa2_print_border,
-    .sg_sa2_print_watermark {
-      display: none;
-    }
-
     @media (max-width: 640px) {
       #sg_sa2_sci7_root {
-        padding: 10px;
+        padding: 10px 6px 24px;
       }
-      .sg_sa2_paper_sheet {
-        padding: 14px 12px 34px 12px;
-      }
-      .sg_sa2_mcq_grid {
+      .sg_sa2_marks_tabs {
         grid-template-columns: 1fr;
       }
-      .sg_sa2_hero_title {
-        font-size: 1.4rem;
+      .sg_sa2_meta_grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .sg_sa2_student_info {
+        grid-template-columns: 1fr;
+      }
+      .sg_sa2_options_grid {
+        grid-template-columns: 1fr;
+      }
+      .sg_sa2_paper_wrap {
+        padding: 14px 12px;
       }
     }
 
-    /* ============================================================
-       FALLBACK DIRECT PRINT CSS (MINIMUM 5mm MARGINS FOR COMPACT PDF)
-       ============================================================ */
-    @media print {
-      @page {
-        size: A4 portrait;
-        margin: 5mm;
-      }
+    /* Direct Print Fallback CSS (for Ctrl+P / Browser Print Menu) */
+    @page {
+      size: A4 portrait;
+      margin: 7mm 8mm;
+    }
 
+    @media print {
       html, body {
         margin: 0 !important;
         padding: 0 !important;
         background: #ffffff !important;
-        color: #000000 !important;
       }
-
-      body > *:not(#sg_sa2_sci7_root) {
-        display: none !important;
+      #sg_sa2_sci7_root {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.34 !important;
       }
-
       .sg_sa2_no_print {
         display: none !important;
         visibility: hidden !important;
         height: 0 !important;
         overflow: hidden !important;
       }
-
-      #sg_sa2_sci7_root {
-        background: #ffffff !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        font-size: 10pt !important;
-        line-height: 1.38 !important;
-      }
-
       .sg_sa2_container {
         max-width: 100% !important;
-        width: 100% !important;
         margin: 0 !important;
       }
-
-      .sg_sa2_print_border {
-        display: block !important;
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        border: 1.5px solid #000000;
-        pointer-events: none;
-        z-index: 9998;
-      }
-
-      .sg_sa2_print_watermark {
-        display: block !important;
-        position: fixed;
-        bottom: 1.5mm;
-        right: 3mm;
-        font-family: Arial, sans-serif;
-        font-size: 8pt;
-        font-weight: 700;
-        color: #555555 !important;
-        background-color: #ffffff !important;
-        padding: 1px 5px;
-        letter-spacing: 0.5px;
-        z-index: 10000;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .sg_sa2_watermark_screen {
-        display: none !important;
-      }
-
-      .sg_sa2_paper_sheet {
-        border: none !important;
-        border-radius: 0 !important;
+      .sg_sa2_paper_wrap {
         box-shadow: none !important;
-        padding: 3mm 4mm 7mm 4mm !important;
+        border: 1.1pt solid #000000 !important;
+        border-radius: 0 !important;
+        padding: 4mm 5mm 8mm 5mm !important;
         margin: 0 !important;
-        background: #ffffff !important;
       }
-
-      .sg_sa2_exam_header {
-        border: 1.5px solid #000000 !important;
-        padding: 6px 10px !important;
-        margin-bottom: 8px !important;
-      }
-
-      .sg_sa2_school_title { font-size: 13pt !important; }
-      .sg_sa2_exam_title { font-size: 11pt !important; margin-bottom: 4px !important; }
-      .sg_sa2_meta_row, .sg_sa2_student_row { font-size: 9.5pt !important; padding-top: 4px !important; margin-top: 4px !important; }
-
-      .sg_sa2_q_section { margin-bottom: 6px !important; }
-      .sg_sa2_q_sec_title {
+      .sg_sa2_section_head {
+        background: #f3f4f6 !important;
+        border-left: 3pt solid #000000 !important;
+        padding: 3px 8px !important;
+        margin: 7px 0 5px 0 !important;
         font-size: 10.5pt !important;
-        margin: 6px 0 4px 0 !important;
-        border-bottom: 1.4px solid #000000 !important;
-        page-break-after: avoid;
-        break-after: avoid;
       }
-
-      .sg_sa2_q_block, .sg_sa2_ak_item {
+      .sg_sa2_q_item {
         margin-bottom: 5px !important;
-        page-break-inside: avoid !important;
         break-inside: avoid !important;
+        page-break-inside: avoid !important;
       }
-
-      .sg_sa2_q_text, .sg_sa2_mcq_grid, .sg_sa2_ak_q, .sg_sa2_ak_a, .sg_sa2_passage_box {
-        font-size: 9.8pt !important;
-        color: #000000 !important;
+      .sg_sa2_q_text,
+      .sg_sa2_options_grid {
+        font-size: 10pt !important;
       }
-
-      .sg_sa2_mcq_grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 2px 12px !important;
-        padding-left: 16px !important;
+      .sg_sa2_ans_line {
+        height: 8.5mm !important;
+        border-bottom: 0.7pt dotted #000000 !important;
       }
-
-      .sg_sa2_svg_wrap {
-        border: 1px solid #000000 !important;
-        margin: 4px 0 5px 14px !important;
-        padding: 4px !important;
-      }
-
-      .sg_sa2_ruled_line {
-        height: 9.5mm !important;
-        border-bottom: 1px dotted #000000 !important;
-      }
-
-      .sg_sa2_ans_lines_box { margin: 2px 0 5px 14px !important; }
-      .sg_sa2_ans_mcq_line { margin: 3px 0 5px 16px !important; font-size: 9.6pt !important; }
-
-      .sg_sa2_table { font-size: 8.8pt !important; min-width: 0 !important; }
-      .sg_sa2_table th {
-        background-color: #e2e8f0 !important;
-        color: #000000 !important;
-        border: 1px solid #000000 !important;
-        padding: 4px 5px !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      .sg_sa2_table td {
-        border: 1px solid #000000 !important;
-        padding: 3.5px 5px !important;
-        color: #000000 !important;
-      }
-      .sg_sa2_bp_heading {
-        font-size: 10.2pt !important;
-        color: #000000 !important;
-        border-left: 3px solid #000000 !important;
+      .sg_sa2_watermark_preview {
+        position: fixed !important;
+        bottom: 2mm !important;
+        right: 4mm !important;
+        font-size: 8pt !important;
+        color: #666666 !important;
+        margin: 0 !important;
       }
     }
   </style>
 </head>
 <body>
-
   <div id="sg_sa2_sci7_root">
-    <!-- Print-only A4 border and corner watermark -->
-    <div class="sg_sa2_print_border" aria-hidden="true"></div>
-    <div class="sg_sa2_print_watermark" aria-hidden="true">SmartGuruji</div>
-
     <div class="sg_sa2_container">
-      <!-- Hero Banner -->
-      <header class="sg_sa2_hero sg_sa2_no_print">
-        <span class="sg_sa2_hero_badge">कर्नाटक राज्य अभ्यासक्रम 2026-27 | प्रथम भाषा मराठी | LBA द्वितीय सत्र</span>
-        <h1 class="sg_sa2_hero_title">इयत्ता 7 वी प्रथम भाषा मराठी — संकलित मूल्यमापन (SA-2) प्रश्नपत्रिका जनरेटर</h1>
-        <p class="sg_sa2_hero_sub">द्वितीय सत्र पाठ 13 ते 26 (LBA सुधारित प्रश्नसंच आधारित) | 30, 40 व 50 गुण | संविधान तक्ता व उत्तरसूचीसह</p>
+
+      <!-- Marathi Description at the Start -->
+      <header class="sg_sa2_intro_card sg_sa2_no_print">
+        <h1 class="sg_sa2_intro_title">इयत्ता 7वी मराठी (प्रथम भाषा) — SA-2 प्रश्नपत्रिका जनरेटर</h1>
+        <p class="sg_sa2_intro_desc">
+          कर्नाटक राज्य अभ्यासक्रम (DSERT / KTBS) इयत्ता 7वी प्रथम भाषा मराठी (द्वितीय सत्र — पाठ 13 ते 26) च्या अधिकृत LBA प्रश्नकोठी, नमुना प्रश्नपत्रिका आणि संविधान तक्त्यावर (Blueprint) आधारित हे मोफत ऑनलाइन <strong>SA-2 प्रश्नपत्रिका जनरेटर टूल</strong> शिक्षक व विद्यार्थ्यांसाठी तयार केले आहे. या टूलद्वारे तुम्ही फक्त एका क्लिकमध्ये <strong>30, 40 किंवा 50 गुणांची</strong> नवीन प्रश्नपत्रिका, प्रश्न व उत्तरपत्रिका, अचूक उत्तरसूची आणि घटकनिहाय ब्लूप्रिंट तयार करून सर्व मोबाइल व संगणक ब्राउझरवर स्वच्छ A4 PDF स्वरूपात प्रिंट किंवा सेव्ह करू शकता.
+        </p>
+        <div class="sg_sa2_intro_badges">
+          <span class="sg_sa2_badge">अभ्यासक्रम: द्वितीय सत्र (पाठ 13 ते 26)</span>
+          <span class="sg_sa2_badge">अधिकृत 40 गुण ब्लूप्रिंटवर आधारित</span>
+          <span class="sg_sa2_badge">30 / 40 / 50 गुण निवड</span>
+          <span class="sg_sa2_badge">Samsung व सर्व ब्राउझरसाठी A4 PDF</span>
+        </div>
       </header>
 
-      <!-- Description in Marathi about the Tool -->
-      <section class="sg_sa2_desc_card sg_sa2_no_print">
-        <h2 class="sg_sa2_desc_title">SA-2 प्रश्नपत्रिका जनरेटर टूलविषयी माहिती</h2>
-        <p style="margin:0 0 8px 0;">
-          कर्नाटक राज्य अभ्यासक्रमातील मराठी माध्यमाच्या शिक्षक आणि विद्यार्थ्यांसाठी <strong>SmartGuruji</strong> ने हे मोफत व स्मार्ट <strong>इयत्ता 7 वी प्रथम भाषा मराठी SA-2 प्रश्नपत्रिका जनरेटर टूल</strong> तयार केले आहे. या टूलमधील सर्व प्रश्न, चित्रावर आधारित प्रश्न आणि आदर्श उत्तरे केवळ अधिकृत <strong>7 वी प्रथम भाषा मराठी LBA सुधारित प्रश्नसंच (द्वितीय सत्र: पाठ 13 ते 26)</strong> मधूनच निवडलेली आहेत.
-        </p>
-        <ul class="sg_sa2_desc_list">
-          <li><strong>30, 40 किंवा 50 गुण निवड:</strong> तुमच्या शाळेच्या गरजेनुसार एका क्लिकवर 30, 40 (12 × 1 गुण, 10 × 2 गुण, 2 × 4 गुण = 24 प्रश्न) किंवा 50 गुणांची नवीन प्रश्नपत्रिका तयार करा.</li>
-          <li><strong>4 स्वतंत्र टॅब्स:</strong> फक्त प्रश्नपत्रिका, प्रश्न व उत्तरपत्रिका (लिहिण्यासाठी पुरेशा ओळींसह), आदर्श उत्तरसूची आणि घटकनिहाय संविधान तक्ता (Blueprint) एकाच ठिकाणी उपलब्ध आहेत.</li>
-          <li><strong>स्वच्छ A4 PDF प्रिंट:</strong> Samsung Internet, Chrome व सर्व मोबाईल/कॉम्प्युटर ब्राउझरवर कोणताही वेबसाइट भाग किंवा टॅब न येता कमी मार्जिनमध्ये सुबक A4 PDF सेव्ह करता येते.</li>
-        </ul>
-      </section>
+      <!-- Interactive Controls Panel -->
+      <section class="sg_sa2_panel sg_sa2_no_print" aria-label="प्रश्नपत्रिका सेटिंग्ज">
+        <div class="sg_sa2_section_label">1. गुणांची निवड करा (Marks Selection):</div>
+        <div class="sg_sa2_marks_tabs" role="tablist">
+          <button type="button" class="sg_sa2_mark_btn" data-marks="30">
+            30 गुण (19 प्रश्न)
+            <small>वेळ: 60 मिनिटे</small>
+          </button>
+          <button type="button" class="sg_sa2_mark_btn sg_sa2_active" data-marks="40">
+            40 गुण (24 प्रश्न)
+            <small>वेळ: 90 मिनिटे</small>
+          </button>
+          <button type="button" class="sg_sa2_mark_btn" data-marks="50">
+            50 गुण (29 प्रश्न)
+            <small>वेळ: 2 तास (120 मिनिटे)</small>
+          </button>
+        </div>
 
-      <!-- Callouts -->
-      <div class="sg_sa2_callout_green sg_sa2_no_print">
-        <strong>अभ्यासक्रम व्याप्ती:</strong> पाठ 13 (संतवाणी) ते पाठ 26 (गोड गाणी) — गद्य, पद्य, व्याकरण (समास, प्रयोग, विभक्ती, संधी, वाक्प्रचार, म्हणी) व चित्रवर्णन यांचा समावेश.
-      </div>
-
-      <div class="sg_sa2_callout_amber sg_sa2_no_print">
-        <strong>सूचना:</strong> खाली शाळेचे नाव, दिनांक व एकूण गुण निवडा. त्यानंतर हव्या त्या टॅबवर क्लिक करून <strong>"प्रिंट / PDF डाउनलोड करा"</strong> बटण दाबा — यामुळे स्वतंत्र स्वच्छ प्रिंट पान उघडेल व PDF मध्ये फक्त प्रश्नपत्रिकाच सेव्ह होईल.
-      </div>
-
-      <!-- Controls Card -->
-      <section class="sg_sa2_card sg_sa2_no_print">
-        <h2 class="sg_sa2_sec_header">
-          <span>प्रश्नपत्रिका तपशील व सेटिंग्ज</span>
-          <span id="sg_sa2_paper_badge">40 गुण | 24 प्रश्न (1M:12, 2M:10, 4M:2)</span>
-        </h2>
-
-        <div class="sg_sa2_grid">
+        <div class="sg_sa2_section_label">2. प्रश्नपत्रिकेचा तपशील (Header Details):</div>
+        <div class="sg_sa2_form_grid">
           <div class="sg_sa2_field">
-            <label class="sg_sa2_label" for="sg_sa2_school_input">शाळेचे नाव (School Name)</label>
-            <input type="text" id="sg_sa2_school_input" class="sg_sa2_input" value="सरकारी मराठी उच्च प्राथमिक शाळा">
+            <label for="sg_sa2_school">शाळेचे नाव</label>
+            <input type="text" id="sg_sa2_school" value="सरकारी मराठी उच्च प्राथमिक शाळा" />
           </div>
           <div class="sg_sa2_field">
-            <label class="sg_sa2_label" for="sg_sa2_exam_input">परीक्षेचे नाव (Exam Name)</label>
-            <input type="text" id="sg_sa2_exam_input" class="sg_sa2_input" value="द्वितीय संकलनात्मक मूल्यमापन (SA-2)">
+            <label for="sg_sa2_exam">परीक्षेचे नाव</label>
+            <input type="text" id="sg_sa2_exam" value="द्वितीय संकलनात्मक मूल्यमापन (SA-2)" />
           </div>
           <div class="sg_sa2_field">
-            <label class="sg_sa2_label" for="sg_sa2_year_input">शैक्षणिक वर्ष (Academic Year)</label>
-            <input type="text" id="sg_sa2_year_input" class="sg_sa2_input" value="2026-27">
+            <label for="sg_sa2_year">शैक्षणिक वर्ष</label>
+            <input type="text" id="sg_sa2_year" value="2026-27" />
           </div>
           <div class="sg_sa2_field">
-            <label class="sg_sa2_label" for="sg_sa2_date_input">दिनांक (Date)</label>
-            <input type="text" id="sg_sa2_date_input" class="sg_sa2_input" value="____ / ____ / 2027">
+            <label for="sg_sa2_date">दिनांक</label>
+            <input type="text" id="sg_sa2_date" value="___ / ___ / 2027" />
           </div>
           <div class="sg_sa2_field">
-            <label class="sg_sa2_label" for="sg_sa2_time_input">वेळ (Time)</label>
-            <input type="text" id="sg_sa2_time_input" class="sg_sa2_input" value="90 मिनिटे">
+            <label for="sg_sa2_time">वेळ</label>
+            <input type="text" id="sg_sa2_time" value="90 मिनिटे" />
           </div>
         </div>
 
-        <!-- Marks Selection Tabs: 30 / 40 / 50 -->
-        <div class="sg_sa2_marks_bar" role="group" aria-label="गुण निवडा">
-          <span class="sg_sa2_marks_label">एकूण गुण निवडा:</span>
-          <button type="button" class="sg_sa2_marks_btn" data-marks="30">30 गुण (19 प्रश्न)</button>
-          <button type="button" class="sg_sa2_marks_btn sg_sa2_active" data-marks="40">40 गुण (24 प्रश्न)</button>
-          <button type="button" class="sg_sa2_marks_btn" data-marks="50">50 गुण (29 प्रश्न)</button>
-        </div>
-
-        <!-- Action Buttons (No Emojis) -->
         <div class="sg_sa2_actions">
-          <button type="button" id="sg_sa2_btn_generate" class="sg_sa2_btn sg_sa2_btn_primary">
-            नवीन प्रश्नपत्रिका तयार करा
-          </button>
-          <button type="button" id="sg_sa2_btn_print" class="sg_sa2_btn sg_sa2_btn_print">
-            प्रिंट / PDF डाउनलोड करा
-          </button>
+          <button type="button" id="sg_sa2_btn_generate" class="sg_sa2_btn_primary">नवीन प्रश्नपत्रिका तयार करा</button>
+          <button type="button" id="sg_sa2_btn_print" class="sg_sa2_btn_print">प्रिंट / PDF डाउनलोड करा</button>
+        </div>
+
+        <div class="sg_sa2_section_label">3. दृश्य निवडा (Select View):</div>
+        <div class="sg_sa2_view_tabs" role="tablist">
+          <button type="button" class="sg_sa2_tab_btn sg_sa2_active" data-view="qp">फक्त प्रश्नपत्रिका</button>
+          <button type="button" class="sg_sa2_tab_btn" data-view="qca">प्रश्न व उत्तरपत्रिका</button>
+          <button type="button" class="sg_sa2_tab_btn" data-view="ak">उत्तरसूची</button>
+          <button type="button" class="sg_sa2_tab_btn" data-view="bp">ब्लूप्रिंट</button>
         </div>
       </section>
 
-      <!-- Mode Selection Tabs -->
-      <nav class="sg_sa2_tabs sg_sa2_no_print" role="tablist" aria-label="दृश्य निवडा">
-        <button type="button" class="sg_sa2_tab_btn sg_sa2_active" data-tab="qp" role="tab">
-          1. फक्त प्रश्नपत्रिका
-        </button>
-        <button type="button" class="sg_sa2_tab_btn" data-tab="qp_lines" role="tab">
-          2. प्रश्न व उत्तरपत्रिका (ओळींसह)
-        </button>
-        <button type="button" class="sg_sa2_tab_btn" data-tab="ak" role="tab">
-          3. उत्तरसूची (Answer Key)
-        </button>
-        <button type="button" class="sg_sa2_tab_btn" data-tab="bp" role="tab">
-          4. संविधान तक्ता (Blueprint)
-        </button>
-      </nav>
+      <!-- Main Printable Area -->
+      <main id="sg_sa2_paper_output" class="sg_sa2_paper_wrap" aria-live="polite">
+        <!-- Rendered dynamically by JS -->
+      </main>
 
-      <!-- Printable Paper Area -->
-      <main id="sg_sa2_output_sheet" class="sg_sa2_paper_sheet"></main>
+      <!-- Interlinks Section at the End -->
+      <aside class="sg_sa2_links_card sg_sa2_no_print" aria-label="उपयुक्त शैक्षणिक लिंक्स">
+        <h2 class="sg_sa2_links_title">बोर्ड परीक्षा 2025-26 व 2026-27 तयारीसाठी उपयुक्त माहिती व लिंक्स</h2>
+        <div class="sg_sa2_links_grid">
+          <a class="sg_sa2_link_item" href="https://smartguruji.in/2026/02/dsert-sa-2-model-questions-papers-blueprints-answer-key.html" target="_blank" rel="noopener">
+            6वी, 7वी नमूना प्रश्नपत्रिका, ब्लूप्रिंट व उत्तरसूची
+            <span class="sg_sa2_link_sub">DSERT SA-2 Model Question Papers</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://www.smartguruji.net/2026/02/7-sa-2-1-20252026.html" target="_blank" rel="noopener">
+            इयत्ता 7वी विज्ञान SA-2 नमूना प्रश्नपत्रिका - 1
+            <span class="sg_sa2_link_sub">संकलित मूल्यमापन - 2 (2025-2026)</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://smartguruji.in/2024/10/ktbs-class-7-marathi-textbook-solution-model-answers-part-2.html" target="_blank" rel="noopener">
+            इयत्ता 7वी मराठी भाग-2 प्रश्नोत्तरे
+            <span class="sg_sa2_link_sub">KTBS Class 7 Marathi Solutions Part-2</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://smartguruji.in/2024/10/karnataka-state-syllabus-7th-class-third-language-english-textbook-solutionspart-2.html" target="_blank" rel="noopener">
+            इयत्ता 7वी इंग्रजी (TL) भाग-2 प्रश्नोत्तरे
+            <span class="sg_sa2_link_sub">Class 7 Third Language English Part-2</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://smartguruji.in/2024/11/karnataka-state-syllabus-7th-social-science-textbook-solutions-part-2.html" target="_blank" rel="noopener">
+            इयत्ता 7वी समाज विज्ञान भाग-2 प्रश्नोत्तरे
+            <span class="sg_sa2_link_sub">Class 7 Social Science Part-2</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://www.smartguruji.net/2025/12/lba-model-question-bank-7th-kannada-sl-tili-kannada.html" target="_blank" rel="noopener">
+            7वी LBA मॉडेल प्रश्नकोठी — द्वितीय भाषा कन्नड (तिळी कन्नड)
+            <span class="sg_sa2_link_sub">7th Kannada SL Tili Kannada LBA</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://smartguruji.net/2026/10/class-7-kutuhal-science-part-2-lba-questions-answers-marathi.html" target="_blank" rel="noopener">
+            इयत्ता 7वी विज्ञान भाग-2 (कुतूहल) LBA प्रश्नोत्तरे
+            <span class="sg_sa2_link_sub">Class 7 Science Part-2 LBA Marathi</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://smartguruji.net/2026/10/class-7-maths-part-2-lba-questions-model-answers-marathi.html" target="_blank" rel="noopener">
+            इयत्ता 7वी गणित प्रकाश भाग-2 LBA प्रश्नोत्तरे
+            <span class="sg_sa2_link_sub">Class 7 Maths Part-2 LBA Marathi</span>
+          </a>
+          <a class="sg_sa2_link_item" href="https://smartguruji.in/2026/09/sa-1-question-papers-2026-27-class-1-to-8.html" target="_blank" rel="noopener">
+            1ली ते 8वी SA-1 प्रश्नपत्रिका 2026-27
+            <span class="sg_sa2_link_sub">सर्व वर्गाच्या सर्व विषयांच्या प्रश्नपत्रिका</span>
+          </a>
+        </div>
+      </aside>
 
-      <!-- Interlinks Section (Web Only — Excluded from PDF) -->
-      <section class="sg_sa2_links_card sg_sa2_no_print">
-        <h2 class="sg_sa2_links_title">बोर्ड परीक्षा व SA-2 तयारीसाठी उपयुक्त लिंक्स (SmartGuruji)</h2>
-        <ul class="sg_sa2_links_list">
-          <li>
-            <a href="https://smartguruji.in/2026/02/dsert-sa-2-model-questions-papers-blueprints-answer-key.html" target="_blank" rel="noopener">
-              6वी, 7वी नमूना प्रश्नपत्रिका (DSERT SA-2)
-              <span class="sg_sa2_links_sub">मॉडेल प्रश्नपत्रिका, ब्लूप्रिंट आणि उत्तरसूची</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.smartguruji.net/2026/02/7-sa-2-1-20252026.html" target="_blank" rel="noopener">
-              इयत्ता 7वी विज्ञान नमूना प्रश्नपत्रिका - 1 (SA-2)
-              <span class="sg_sa2_links_sub">संकलित मूल्यमापन - 2 सराव पेपर</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://smartguruji.in/2024/10/ktbs-class-7-marathi-textbook-solution-model-answers-part-2.html" target="_blank" rel="noopener">
-              इयत्ता 7वी मराठी भाग-2 संपूर्ण प्रश्नोत्तरे
-              <span class="sg_sa2_links_sub">KTBS पाठ्यपुस्तक स्वाध्याय व आदर्श उत्तरे</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://smartguruji.in/2024/10/karnataka-state-syllabus-7th-class-third-language-english-textbook-solutionspart-2.html" target="_blank" rel="noopener">
-              इयत्ता 7वी इंग्रजी (TL) भाग-2 प्रश्नोत्तरे
-              <span class="sg_sa2_links_sub">तृतीय भाषा इंग्रजी स्वाध्याय व उत्तरे</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://smartguruji.in/2024/11/karnataka-state-syllabus-7th-social-science-textbook-solutions-part-2.html" target="_blank" rel="noopener">
-              इयत्ता 7वी समाज विज्ञान भाग-2 प्रश्नोत्तरे
-              <span class="sg_sa2_links_sub">कर्नाटक राज्य अभ्यासक्रम स्वाध्याय उत्तरे</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.smartguruji.net/2025/12/lba-model-question-bank-7th-kannada-sl-tili-kannada.html" target="_blank" rel="noopener">
-              7ನೇ ತರಗತಿ LBA ಮಾದರಿ ಪ್ರಶ್ನಕೋಠಿ — ತಿಳಿ ಕನ್ನಡ
-              <span class="sg_sa2_links_sub">ದ್ವಿತೀಯ ಭಾಷೆ ಕನ್ನಡ LBA प्रश्नसंच</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://smartguruji.net/2026/10/class-7-kutuhal-science-part-2-lba-questions-answers-marathi.html" target="_blank" rel="noopener">
-              इयत्ता 7वी विज्ञान (कुतूहल) भाग-2 LBA प्रश्नोत्तरे
-              <span class="sg_sa2_links_sub">मराठी माध्यम LBA सराव प्रश्नसंच</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://smartguruji.net/2026/10/class-7-maths-part-2-lba-questions-model-answers-marathi.html" target="_blank" rel="noopener">
-              इयत्ता 7वी गणित प्रकाश भाग-2 LBA प्रश्नोत्तरे
-              <span class="sg_sa2_links_sub">मराठी माध्यम आदर्श उत्तरे व पायऱ्या</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://smartguruji.in/2026/09/sa-1-question-papers-2026-27-class-1-to-8.html" target="_blank" rel="noopener">
-              1ली ते 8वी SA-1 प्रश्नपत्रिका 2026-27
-              <span class="sg_sa2_links_sub">सर्व वर्गाच्या सर्व विषयांच्या प्रश्नपत्रिका</span>
-            </a>
-          </li>
-        </ul>
-      </section>
     </div>
   </div>
 
@@ -946,731 +733,991 @@
     (function () {
       'use strict';
 
-      /* ============================================================
-         14 SECOND-SEMESTER UNITS (FROM 7thFL-Marathi-LBA-Revised PDF)
-         ============================================================ */
-      const SG_UNITS = {
-        13: { name: 'पाठ 13: संतवाणी (अभंग व श्लोक)', area: 'पद्य विभाग' },
-        14: { name: 'पाठ 14: डॉ. मौलाना अबुल कलाम आझाद', area: 'गद्य विभाग' },
-        15: { name: 'पाठ 15: तीन प्रश्न (चित्रकथा)', area: 'गद्य विभाग' },
-        16: { name: 'पाठ 16: क्षणात जिंकीन (कविता)', area: 'पद्य विभाग' },
-        17: { name: 'पाठ 17: आमची गोव्याची सहल', area: 'गद्य विभाग' },
-        18: { name: 'पाठ 18: वयाची अट नाही', area: 'गद्य विभाग' },
-        19: { name: 'पाठ 19: अपंग आम्हा म्हणू नका (कविता)', area: 'पद्य विभाग' },
-        20: { name: 'पाठ 20: जावयाची करामत', area: 'गद्य विभाग' },
-        21: { name: 'पाठ 21: वाढती लोकसंख्या - एक समस्या', area: 'गद्य विभाग' },
-        22: { name: 'पाठ 22: भलरी (कविता)', area: 'पद्य विभाग' },
-        23: { name: 'पाठ 23: मनातलं चांदणं', area: 'गद्य विभाग' },
-        24: { name: 'पाठ 24: वीर स्त्री रायबागन', area: 'गद्य विभाग' },
-        25: { name: 'पाठ 25: शब्दखेळ (म्हणी, कोडी व व्याकरण)', area: 'भाषिक कौशल्य व व्याकरण' },
-        26: { name: 'पाठ 26: गोड गाणी (पूरक अभ्यास)', area: 'पद्य विभाग' }
-      };
+      /* =====================================================================
+         INLINE HIGH-CONTRAST SVG DIAGRAMS (Strictly from Source PDFs)
+         ===================================================================== */
+      var SVG_BHIMGAD_BOARD =
+        '<svg viewBox="0 0 460 198" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="भीमगड प्राणीसंग्रहालय फलक">' +
+        '<rect x="2" y="2" width="456" height="194" rx="5" fill="#ffffff" stroke="#111111" stroke-width="2"/>' +
+        '<rect x="8" y="8" width="444" height="36" fill="#f3f4f6" stroke="#111111" stroke-width="1.2"/>' +
+        '<text x="230" y="24" font-size="13.5" font-weight="800" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">भीमगड प्राणीसंग्रहालय, खानापूर</text>' +
+        '<text x="230" y="39" font-size="11" font-weight="700" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">आपले सहर्ष स्वागत करीत आहे — पर्यटकांसाठी महत्त्वाची नियमावली</text>' +
+        '<text x="16" y="64" font-size="11" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">1. प्राण्यांच्या पिंजऱ्यापासून सुरक्षित अंतर राखा आणि पिंजऱ्यात हात घालू नका.</text>' +
+        '<text x="16" y="85" font-size="11" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">2. प्राण्यांना बाहेरचे कोणतेही खाद्यपदार्थ देऊ नका, यामुळे त्यांचे आरोग्य बिघडू शकते.</text>' +
+        '<text x="16" y="106" font-size="11" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">3. परिसरात शांतता राखा. मोठ्याने ओरडल्यामुळे प्राणी बिथरू शकतात.</text>' +
+        '<text x="16" y="127" font-size="11" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">4. प्लास्टिकच्या पिशव्या किंवा कचरा परिसरात टाकू नका. कचरा नेहमी कचराकुंडीतच टाकावा.</text>' +
+        '<text x="16" y="148" font-size="11" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">5. प्राण्यांचे फोटो काढताना ‘फ्लॅश’ (Flash) चा वापर करू नका.</text>' +
+        '<line x1="16" y1="162" x2="444" y2="162" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>' +
+        '<text x="438" y="177" font-size="11" font-weight="700" text-anchor="end" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">व्यवस्थापक</text>' +
+        '<text x="438" y="191" font-size="10.5" text-anchor="end" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">प्राणीसंग्रहालय विभाग</text>' +
+        '</svg>';
 
-      /* ============================================================
-         INLINE HIGH-CONTRAST B&W SVG DIAGRAMS (FROM SOURCE LBA PDF)
-         ============================================================ */
-      const SG_DIAGRAMS = {
-        /* Ch 13 Q62: Environment Protection (परिसर संरक्षण) */
-        env_protect:
-          '<svg width="360" height="140" viewBox="0 0 360 140" xmlns="http://www.w3.org/2000/svg">' +
-          '<style>text{font-family:sans-serif;font-size:10px;font-weight:bold;fill:#000;}</style>' +
-          '<rect x="2" y="2" width="356" height="136" fill="none" stroke="#000" stroke-width="1.2"/>' +
-          '<circle cx="310" cy="28" r="14" fill="none" stroke="#000" stroke-width="1.6"/>' +
-          '<path d="M55,24 Q62,18 69,24 Q76,18 83,24" fill="none" stroke="#000" stroke-width="1.2"/>' +
-          /* Trees */
-          '<line x1="50" y1="115" x2="50" y2="75" stroke="#000" stroke-width="3"/>' +
-          '<circle cx="50" cy="60" r="22" fill="#fff" stroke="#000" stroke-width="1.6"/>' +
-          '<line x1="110" y1="115" x2="110" y2="82" stroke="#000" stroke-width="2.5"/>' +
-          '<circle cx="110" cy="68" r="18" fill="#fff" stroke="#000" stroke-width="1.6"/>' +
-          /* Clean Dustbin */
-          '<rect x="172" y="82" width="34" height="34" fill="none" stroke="#000" stroke-width="1.6"/>' +
-          '<line x1="168" y1="82" x2="210" y2="82" stroke="#000" stroke-width="2"/>' +
-          '<text x="175" y="103">कचरा</text>' +
-          /* Plant sapling & River */
-          '<path d="M235,115 C255,95 290,95 345,115" fill="none" stroke="#000" stroke-width="1.5"/>' +
-          '<path d="M245,126 C265,108 295,108 350,126" fill="none" stroke="#000" stroke-width="1.5"/>' +
-          '<text x="18" y="132">झाडे लावा, झाडे जगवा — स्वच्छ व सुंदर परिसर</text>' +
-          '</svg>',
+      var SVG_MATDAN_POSTER =
+        '<svg viewBox="0 0 460 154" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="मतदान जनजागृती भित्तीपत्रक">' +
+        '<rect x="2" y="2" width="456" height="150" rx="5" fill="#ffffff" stroke="#111111" stroke-width="2"/>' +
+        '<rect x="10" y="10" width="440" height="30" fill="#f3f4f6" stroke="#111111" stroke-width="1.2"/>' +
+        '<text x="230" y="30" font-size="13.5" font-weight="800" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">मतदान जनजागृती भित्तीपत्रक — आपले मत, आपली ताकद</text>' +
+        '<rect x="26" y="66" width="88" height="64" fill="#f8fafc" stroke="#111111" stroke-width="1.8"/>' +
+        '<rect x="46" y="58" width="48" height="8" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>' +
+        '<rect x="60" y="44" width="20" height="18" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>' +
+        '<text x="70" y="98" font-size="11" font-weight="700" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">मतपेटी</text>' +
+        '<text x="70" y="114" font-size="10" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">(EVM)</text>' +
+        '<text x="136" y="68" font-size="11.5" font-weight="700" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">1. मतदानाचे पात्र वय: 18 वर्षे पूर्ण.</text>' +
+        '<text x="136" y="90" font-size="11.5" font-weight="700" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">2. मतदान केंद्रावर जाऊन आपला हक्क बजावा.</text>' +
+        '<text x="136" y="112" font-size="11.5" font-weight="700" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">3. लोकशाही बळकट करण्यासाठी मतदान करणे आवश्यक आहे.</text>' +
+        '<text x="136" y="134" font-size="11" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">राष्ट्रीय मतदार दिन: 25 जानेवारी</text>' +
+        '</svg>';
 
-        /* Ch 22 Q6: Harvest / Farmer Field Scene (भलरी / सुगीचे शेत) */
-        harvest_scene:
-          '<svg width="360" height="140" viewBox="0 0 360 140" xmlns="http://www.w3.org/2000/svg">' +
-          '<style>text{font-family:sans-serif;font-size:10px;font-weight:bold;fill:#000;}</style>' +
-          '<rect x="2" y="2" width="356" height="136" fill="none" stroke="#000" stroke-width="1.2"/>' +
-          /* Hills & Sun */
-          '<polyline points="2,78 75,34 155,74 235,32 320,76 358,56" fill="none" stroke="#000" stroke-width="1.6"/>' +
-          '<circle cx="188" cy="30" r="13" fill="none" stroke="#000" stroke-width="1.5"/>' +
-          /* Standing Crops */
-          '<line x1="25" y1="122" x2="25" y2="92" stroke="#000" stroke-width="1.5"/>' +
-          '<line x1="42" y1="122" x2="42" y2="88" stroke="#000" stroke-width="1.5"/>' +
-          '<line x1="59" y1="122" x2="59" y2="92" stroke="#000" stroke-width="1.5"/>' +
-          '<line x1="76" y1="122" x2="76" y2="88" stroke="#000" stroke-width="1.5"/>' +
-          '<line x1="93" y1="122" x2="93" y2="92" stroke="#000" stroke-width="1.5"/>' +
-          /* Farmer figure */
-          '<circle cx="170" cy="80" r="8" fill="none" stroke="#000" stroke-width="1.6"/>' +
-          '<line x1="170" y1="88" x2="170" y2="112" stroke="#000" stroke-width="1.8"/>' +
-          '<line x1="170" y1="95" x2="152" y2="104" stroke="#000" stroke-width="1.5"/>' +
-          '<line x1="170" y1="95" x2="188" y2="102" stroke="#000" stroke-width="1.5"/>' +
-          '<line x1="170" y1="112" x2="160" y2="126" stroke="#000" stroke-width="1.6"/>' +
-          '<line x1="170" y1="112" x2="180" y2="126" stroke="#000" stroke-width="1.6"/>' +
-          /* Grain heaps */
-          '<path d="M230,122 Q265,86 300,122 Z" fill="none" stroke="#000" stroke-width="1.6"/>' +
-          '<text x="242" y="116">धान्याची रास</text>' +
-          '<text x="16" y="134">सुगीच्या काळातील शेत व कष्टाळू शेतकरी</text>' +
-          '</svg>'
-      };
+      var SVG_PARISHAR_POSTER =
+        '<svg viewBox="0 0 460 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="परिसर संरक्षण चित्र">' +
+        '<rect x="2" y="2" width="456" height="152" rx="5" fill="#ffffff" stroke="#111111" stroke-width="1.8"/>' +
+        '<circle cx="52" cy="34" r="15" fill="none" stroke="#111111" stroke-width="1.6"/>' +
+        '<path d="M126 32 Q133 24 140 32 Q147 24 154 32" fill="none" stroke="#111111" stroke-width="1.5"/>' +
+        '<rect x="44" y="90" width="14" height="45" fill="#e5e7eb" stroke="#111111" stroke-width="1.5"/>' +
+        '<circle cx="51" cy="76" r="24" fill="#f3f4f6" stroke="#111111" stroke-width="1.6"/>' +
+        '<circle cx="35" cy="82" r="14" fill="#f3f4f6" stroke="#111111" stroke-width="1.4"/>' +
+        '<circle cx="67" cy="82" r="14" fill="#f3f4f6" stroke="#111111" stroke-width="1.4"/>' +
+        '<rect x="132" y="96" width="28" height="39" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="128" y1="96" x2="164" y2="96" stroke="#111111" stroke-width="2"/>' +
+        '<text x="146" y="117" font-size="9" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">कचरा</text>' +
+        '<text x="146" y="128" font-size="9" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">कुंडी</text>' +
+        '<circle cx="222" cy="72" r="10" fill="none" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="222" y1="82" x2="222" y2="112" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="222" y1="92" x2="244" y2="104" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="222" y1="92" x2="205" y2="104" stroke="#111111" stroke-width="1.6"/>' +
+        '<line x1="222" y1="112" x2="212" y2="135" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="222" y1="112" x2="232" y2="135" stroke="#111111" stroke-width="1.8"/>' +
+        '<line x1="258" y1="114" x2="258" y2="135" stroke="#111111" stroke-width="1.8"/>' +
+        '<ellipse cx="252" cy="112" rx="7" ry="4" fill="#f3f4f6" stroke="#111111" stroke-width="1.3"/>' +
+        '<ellipse cx="264" cy="112" rx="7" ry="4" fill="#f3f4f6" stroke="#111111" stroke-width="1.3"/>' +
+        '<path d="M300 135 Q336 112 374 122 Q410 130 456 114 L456 152 L300 152 Z" fill="#f3f4f6" stroke="#111111" stroke-width="1.4"/>' +
+        '<text x="378" y="142" font-size="10.5" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">स्वच्छ नदी</text>' +
+        '<line x1="2" y1="135" x2="458" y2="135" stroke="#111111" stroke-width="1.4"/>' +
+        '<text x="315" y="34" font-size="13" font-weight="800" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">स्वच्छ परिसर, सुंदर परिसर</text>' +
+        '<text x="315" y="54" font-size="11" text-anchor="middle" fill="#111111" font-family="Noto Sans Devanagari, sans-serif">झाडे लावा, झाडे जगवा • पाणी वाचवा</text>' +
+        '</svg>';
 
-      /* ============================================================
-         BLUEPRINT CONFIGS (30 / 40 / 50 MARKS)
-         40 MARKS: 1M = 12Q (12M), 2M = 10Q (20M), 4M = 2Q (8M) => 24Q, 40M
-         ============================================================ */
-      const SG_CONFIGS = {
-        30: {
-          marks: 30,
-          totalQ: 19,
-          defaultTime: '60 मिनिटे',
-          summaryText: '30 गुण | 19 प्रश्न (1M:12, 2M:5, 4M:2)',
-          secCounts: { s1: 4, s2: 6, s3: 2, s4: 5, s5: 2 },
-          plan: {
-            s1: [13, 15, 17, 23],
-            s2: [14, 16, 18, 19, 21, 24],
-            s3: [20, 25],
-            s4: [13, 14, 17, 18, 22],
-            s5: [13, 21]
-          },
-          objectives: [
-            { name: 'ज्ञान (Knowledge)', q: 6, m: 8 },
-            { name: 'आकलन (Understanding)', q: 9, m: 12 },
-            { name: 'अभिव्यक्ती / उपयोजन', q: 3, m: 6 },
-            { name: 'प्रशंसा (Appreciation)', q: 1, m: 4 }
-          ]
+      /* =====================================================================
+         CHAPTER-WISE QUESTION BANK (Strictly from LBA PDF & MQP PDF)
+         Mapped exactly to the 13 Topics in the Official Blueprint Image:
+         1. संतवाणी (क)         2. डॉ. मौलाना अबुल कलाम   3. तीन प्रश्न
+         4. क्षणात जिंकीन (क)    5. आमची गोव्याची सहल       6. वयाची अट नाही
+         7. अपंग आम्हा म्हणू नका (क) 8. जावयाची करामत       9. वाढती लोकसंख्या
+         10. भलरी (क)           11. मनातले चांदणे          12. वीर स्त्री रायबागन
+         13. भाषिक कौशल्य
+         ===================================================================== */
+      var BANK = [
+        // --- 1. संतवाणी (क) ---
+        {
+          id: 'c1_m1', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: '‘अमृतानुभव’ हा ग्रंथ कोणी लिहिला?',
+          opts: ['A) संत तुकाराम', 'B) संत ज्ञानेश्वर', 'C) संत रामदास', 'D) संत नामदेव'],
+          ans: 'B) संत ज्ञानेश्वर'
         },
-        40: {
-          marks: 40,
-          totalQ: 24,
-          defaultTime: '90 मिनिटे',
-          summaryText: '40 गुण | 24 प्रश्न (1M:12, 2M:10, 4M:2)',
-          secCounts: { s1: 4, s2: 6, s3: 2, s4: 10, s5: 2 },
-          plan: {
-            s1: [13, 15, 17, 23],
-            s2: [14, 16, 19, 21, 24, 26],
-            s3: [20, 25],
-            s4: [13, 14, 15, 17, 18, 19, 20, 22, 23, 24],
-            s5: [13, 22]
-          },
-          objectives: [
-            { name: 'ज्ञान (Knowledge)', q: 8, m: 10 },
-            { name: 'आकलन (Understanding)', q: 12, m: 14 },
-            { name: 'अभिव्यक्ती / उपयोजन', q: 3, m: 12 },
-            { name: 'प्रशंसा (Appreciation)', q: 1, m: 4 }
-          ]
+        {
+          id: 'c1_m2', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: '‘वृक्षवल्ली आम्हा सोयरे’ हा अभंग कोणत्या संतांनी लिहिला?',
+          opts: ['A) संत नामदेव', 'B) संत तुकाराम', 'C) संत ज्ञानेश्वर', 'D) संत रामदास'],
+          ans: 'B) संत तुकाराम'
         },
-        50: {
-          marks: 50,
-          totalQ: 29,
-          defaultTime: '2 तास (120 मिनिटे)',
-          summaryText: '50 गुण | 29 प्रश्न (1M:14, 2M:12, 4M:3)',
-          secCounts: { s1: 6, s2: 6, s3: 2, s4: 12, s5: 3 },
-          plan: {
-            s1: [13, 15, 17, 18, 22, 23],
-            s2: [14, 16, 19, 21, 24, 26],
-            s3: [20, 25],
-            s4: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
-            s5: [13, 21, 22]
-          },
-          objectives: [
-            { name: 'ज्ञान (Knowledge)', q: 10, m: 14 },
-            { name: 'आकलन (Understanding)', q: 13, m: 20 },
-            { name: 'अभिव्यक्ती / उपयोजन', q: 4, m: 10 },
-            { name: 'प्रशंसा (Appreciation)', q: 2, m: 6 }
-          ]
+        {
+          id: 'c1_f1', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: 'करुणाष्टके _________ यांनी लिहिली.',
+          ans: 'संत रामदास'
+        },
+        {
+          id: 'c1_f2', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: '‘ज्ञानेश्वरी’ या ग्रंथाला _________ असेही म्हणतात.',
+          ans: 'भावार्थ दीपिका'
+        },
+        {
+          id: 'c1_v1', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'समानार्थी शब्द लिहा: 1) मित्र  2) शरीर',
+          ans: '1) मित्र — सखा   2) शरीर — काया / देह'
+        },
+        {
+          id: 'c1_s1', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'आपण सद्गुरू का केला पाहिजे?',
+          ans: 'सद्गुरू आपल्याला योग्य वाट दाखवतात, अडचणीच्या वेळी मार्गदर्शन व मदत करतात. आपल्याबरोबर सद्गुरू असल्यास कोणाच्याही पाठिंब्याची गरज राहत नाही; म्हणून आपण सद्गुरू केला पाहिजे.'
+        },
+        {
+          id: 'c1_s2', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'वन व पशुपक्षी यांचे संरक्षण आपण का केले पाहिजे?',
+          ans: 'वन व पशुपक्षी हे आपले सगेसोयरे आहेत. वनांमुळे हवा शुद्ध राहते व पाऊस पडतो, तर पशुपक्ष्यांच्या सुस्वराने मन आनंदित होते; म्हणून त्यांचे संरक्षण करणे गरजेचे आहे.'
+        },
+        {
+          id: 'c1_s3', chId: 1, ch: '1. संतवाणी (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'उपयोजन',
+          q: 'खालील चरणाचे गट करून लघु-गुरू चिन्हे द्या व गण ओळखा: “मना सज्जना भक्ती पंथेचि जावे।”',
+          ans: 'गट व चिन्हे: मनास (U - U), ज्जनाभ (U - U), क्तीपंथे (- U U), चिजावे (U - -) — मात्रा: 4 + 4 + 4 + 4 = 16 (भुजंगप्रयात / य गण रचना).'
+        },
+
+        // --- 2. डॉ. मौलाना अबुल कलाम ---
+        {
+          id: 'c2_f1', chId: 2, ch: '2. डॉ. मौलाना अबुल कलाम', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: 'स्वतंत्र भारताचे पहिले शिक्षणमंत्री _________ होते.',
+          ans: 'डॉ. मौलाना अबुल कलाम आझाद'
+        },
+        {
+          id: 'c2_f2', chId: 2, ch: '2. डॉ. मौलाना अबुल कलाम', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: '1992 साली भारत सरकारने आझाद यांना _________ हा पुरस्कार दिला.',
+          ans: 'भारतरत्न'
+        },
+        {
+          id: 'c2_v1', chId: 2, ch: '2. डॉ. मौलाना अबुल कलाम', area: 'गद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'वाक्याचा प्रकार लिहा: “तुला वाचनाची आवड आहे का?”',
+          ans: 'प्रश्नार्थक वाक्य'
+        },
+        {
+          id: 'c2_v2', chId: 2, ch: '2. डॉ. मौलाना अबुल कलाम', area: 'गद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'वाक्याचा प्रकार लिहा: “खिडकी उघड.”',
+          ans: 'आज्ञार्थी वाक्य'
+        },
+        {
+          id: 'c2_s1', chId: 2, ch: '2. डॉ. मौलाना अबुल कलाम', area: 'गद्य', sec: 'sa', m: 2, obj: 'ज्ञान',
+          q: 'बंगालची फाळणी कोणी व केव्हा केली?',
+          ans: 'इसवी सन 1905 मध्ये लॉर्ड कर्झन या व्हाईसरॉयने बंगालची फाळणी केली.'
+        },
+        {
+          id: 'c2_s2', chId: 2, ch: '2. डॉ. मौलाना अबुल कलाम', area: 'गद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'डॉ. अबुल कलाम आझाद यांनी इंग्रजी भाषेचा अभ्यास स्वतंत्रपणे का सुरू केला?',
+          ans: 'त्या काळात इंग्रजी भाषेचा प्रसार वाढत चालला होता. आधुनिक शिक्षण घेण्यासाठी इंग्रजीचे ज्ञान आवश्यक आहे याची जाणीव होऊन त्यांनी इंग्रजी भाषेचा अभ्यास स्वतंत्रपणे सुरू केला.'
+        },
+        {
+          id: 'c2_s3', chId: 2, ch: '2. डॉ. मौलाना अबुल कलाम', area: 'गद्य', sec: 'sa', m: 2, obj: 'ज्ञान',
+          q: 'संगीत, कला व साहित्याच्या विकासासाठी डॉ. आझाद यांनी कोणत्या अकादमींची स्थापना केली?',
+          ans: 'त्यांनी संगीत नाटक अकादमी, साहित्य अकादमी आणि ललित कला अकादमी या तीन अकादमींची स्थापना केली.'
+        },
+
+        // --- 3. तीन प्रश्न ---
+        {
+          id: 'c3_m1', chId: 3, ch: '3. तीन प्रश्न', area: 'गद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'राजाला त्याच्या प्रश्नांची उत्तरे कोणी दिली?',
+          opts: ['A) प्रधानजी', 'B) मेंढपाळ', 'C) राणी', 'D) प्रवासी'],
+          ans: 'B) मेंढपाळ'
+        },
+        {
+          id: 'c3_m2', chId: 3, ch: '3. तीन प्रश्न', area: 'गद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'उत्तर न दिलेल्या व्यक्तीस राजाने कोणती शिक्षा फर्मावली?',
+          opts: ['A) कडेलोट', 'B) तुरुंगवास', 'C) फाशी', 'D) शिरच्छेद'],
+          ans: 'D) शिरच्छेद'
+        },
+        {
+          id: 'c3_v1', chId: 3, ch: '3. तीन प्रश्न', area: 'गद्य', sec: 'vsa', m: 1, obj: 'उपयोजन',
+          q: 'खालील शब्दाचा वाक्यात उपयोग करा: ‘अरेरावी’',
+          ans: 'राजाची अरेरावी लोकांना सहन होत नव्हती.'
+        },
+        {
+          id: 'c3_v2', chId: 3, ch: '3. तीन प्रश्न', area: 'गद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'संधी विग्रह करा: ‘मनोराज्य’ किंवा ‘निस्तेज’.',
+          ans: 'मनः + राज्य = मनोराज्य / निः + तेज = निस्तेज'
+        },
+        {
+          id: 'c3_f1', chId: 3, ch: '3. तीन प्रश्न', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: 'प्रधानजीने राजाच्या प्रश्नांची उत्तरे मिळवण्यासाठी _________ दिवसाची मुदत मागितली.',
+          ans: 'एक'
+        },
+
+        // --- 4. क्षणात जिंकीन (क) ---
+        {
+          id: 'c4_s1', chId: 4, ch: '4. क्षणात जिंकीन (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'ज्ञान',
+          q: 'खालील कविता पूर्ण करा:\nज्ञानीयांची कुणी ____________________\n____________________ क्षणात जिंकीन ||',
+          ans: 'ज्ञानीयांची कुणी लावूनी तीट काळी, माथा टेकून भारतभूमीपुढे, क्षणात जिंकीन || (पाठातील कवितेनुसार योग्य ओळी).'
+        },
+        {
+          id: 'c4_s2', chId: 4, ch: '4. क्षणात जिंकीन (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'खालील काव्यपंक्ती वाचून प्रश्नांची उत्तरे लिहा:\na) दिवसाच्या कोणत्या वेळेचे वर्णन केले आहे?  b) प्रकाश कोठून वाहतो आहे?',
+          passage: 'फिटे अंधाराचे जाळे झाले मोकळे आकाश |\nदरी खोऱ्यातून वाहे एक प्रकाश प्रकाश ||',
+          ans: 'a) पहाटेच्या (सकाळच्या) वेळेचे वर्णन केले आहे.  b) प्रकाश दरी-खोऱ्यातून वाहत आहे.'
+        },
+        {
+          id: 'c4_s3', chId: 4, ch: '4. क्षणात जिंकीन (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'प्रशंसा',
+          q: '‘क्षणात जिंकीन’ कवितेत कवी सूर्यदेवाला कोणती विनंती करतो व कोणाची दृष्ट काढण्यास सांगतो?',
+          ans: 'कवी सूर्यदेवाला भारतभूमीला स्पर्श करण्याची विनंती करतो आणि ज्ञानियांची दृष्ट काढण्यास सांगतो.'
+        },
+        {
+          id: 'c4_s4', chId: 4, ch: '4. क्षणात जिंकीन (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'विभक्ती म्हणजे काय? कोणत्याही दोन विभक्तींची नावे लिहा.',
+          ans: 'वाक्यातील क्रियापदाशी किंवा इतर शब्दांशी असणारा संबंध दर्शवण्यासाठी नाम किंवा सर्वनामाच्या रूपात जो बदल केला जातो, त्यास विभक्ती म्हणतात. उदा. प्रथमा, द्वितीया.'
+        },
+
+        // --- 5. आमची गोव्याची सहल ---
+        {
+          id: 'c5_f1', chId: 5, ch: '5. आमची गोव्याची सहल', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: '_________ येथे मांडवी नदी अरबी समुद्राला मिळते.',
+          ans: 'मीरामार'
+        },
+        {
+          id: 'c5_f2', chId: 5, ch: '5. आमची गोव्याची सहल', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: 'गोव्याला _________ साली स्वातंत्र्य मिळाले.',
+          ans: '1961'
+        },
+        {
+          id: 'c5_m1', chId: 5, ch: '5. आमची गोव्याची सहल', area: 'गद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'गोव्यातील प्रमुख नदी कोणती?',
+          opts: ['A) गंगा', 'B) मलप्रभा', 'C) मांडवी', 'D) कावेरी'],
+          ans: 'C) मांडवी'
+        },
+        {
+          id: 'c5_s1', chId: 5, ch: '5. आमची गोव्याची सहल', area: 'गद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'गोव्याचा समुद्रकिनारा कसा आहे?',
+          ans: 'गोव्याचा समुद्रकिनारा अत्यंत सुंदर, स्वच्छ वाळूचा व मस्त वाऱ्याचा आहे. तेथे निसर्गरम्य सूर्यास्त पाहायला मिळतो.'
+        },
+        {
+          id: 'c5_s2', chId: 5, ch: '5. आमची गोव्याची सहल', area: 'गद्य', sec: 'sa', m: 2, obj: 'ज्ञान',
+          q: 'डोनापॉल येथे मुलांनी काय पाहिले?',
+          ans: 'डोनापॉल येथे इंडियन ओशियनोग्राफिक सेंटर असून तेथे स्लाईड्स व चित्रफितीद्वारे जहाजे, त्यांची रचना आणि समुद्रातील जैविक विश्वाची माहिती पाहायला मिळाली.'
+        },
+
+        // --- 6. वयाची अट नाही ---
+        {
+          id: 'c6_v1', chId: 6, ch: '6. वयाची अट नाही', area: 'गद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'पुढील शब्दाचा अर्थ लिहा: ‘साक्षर’',
+          ans: 'लिहिता-वाचता येणारा.'
+        },
+        {
+          id: 'c6_v2', chId: 6, ch: '6. वयाची अट नाही', area: 'गद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'खालील वाक्यातील कर्ता, कर्म आणि क्रियापद ओळखा: “आजीने शिकण्याचा निश्चय केला.”',
+          ans: 'कर्ता: आजीने | कर्म: निश्चय | क्रियापद: केला'
+        },
+        {
+          id: 'c6_m1', chId: 6, ch: '6. वयाची अट नाही', area: 'गद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'लेखिकेच्या आजीचे नाव काय होते?',
+          opts: ['A) कृष्णाक्का', 'B) सुधामूर्ती', 'C) मृणालिनी', 'D) काशी'],
+          ans: 'A) कृष्णाक्का'
+        },
+        {
+          id: 'c6_s1', chId: 6, ch: '6. वयाची अट नाही', area: 'गद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'कोणी कोणास म्हटले ते लिहा: “अव्वा, सगळं ठीक आहे ना? तू बरी आहेस ना?”',
+          ans: 'हे वाक्य लेखिकेने (सुधामूर्ती यांनी) आजीला (कृष्णाक्का यांना) म्हटले आहे.'
+        },
+        {
+          id: 'c6_s2', chId: 6, ch: '6. वयाची अट नाही', area: 'गद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'आजीने शिकण्याचा दृढ निश्चय का केला?',
+          ans: 'शिक्षण नसल्यामुळे माणूस परावलंबी बनतो. लेखिका गावी गेल्यावर आजीला स्वतः ‘काशीयात्रा’ वाचता आली नाही; म्हणून स्वावलंबी होण्यासाठी आजीने शिकण्याचा दृढ निश्चय केला.'
+        },
+
+        // --- 7. अपंग आम्हा म्हणू नका (क) ---
+        {
+          id: 'c7_l1', chId: 7, ch: '7. अपंग आम्हा म्हणू नका (क)', area: 'पद्य', sec: 'la', m: 4, obj: 'प्रशंसा',
+          isPicture: false,
+          q: 'खालील काव्यरचना वाचून तिचा भावार्थ सविस्तर (7 ते 8 ओळींत) लिहा:',
+          passage: 'अपंग आम्हां म्हणू नका\nतुमच्यापेक्षा उणे वेगळे मुळीच आम्हां गणू नका\nअपंग आम्हां म्हणू नका !\nकळते आम्हां ऊनसावली, सुगंध येतो चोरपाउली\nडोळ्यांवाचून डोळस आम्ही स्पर्श देतसे सहजसुखा\nअपंग आम्हां म्हणू नका !',
+          ans: '‘अपंग आम्हा म्हणू नका’ या कवितेतून कवयित्री दिव्यांग व्यक्तींचा आत्मविश्वास व जिद्द व्यक्त करतात. दिव्यांग व्यक्ती म्हणतात की, आम्हाला तुमच्यापेक्षा कमी किंवा वेगळे समजू नका. जरी आम्हाला डोळे नसले तरी ऊन-सावलीची जाणीव आम्हाला होते, चोरपावलांनी येणारा सुगंध आम्हाला कळतो आणि स्पर्शातूनच आम्हाला सहजसुख मिळते. डोळ्यांवाचूनही आम्ही डोळस व समजूतदार आहोत. आमच्यातही जिद्द व कर्तृत्व आहे; म्हणून आम्हाला अपंग म्हणू नका.'
+        },
+        {
+          id: 'c7_l2', chId: 7, ch: '7. अपंग आम्हा म्हणू नका (क)', area: 'पद्य', sec: 'la', m: 4, obj: 'प्रशंसा',
+          isPicture: false,
+          q: 'खालील कवितेच्या ओळींचा अर्थ तुमच्या शब्दांत सविस्तर लिहा व दिव्यांग व्यक्तींशी आपण कसे वागले पाहिजे ते स्पष्ट करा:',
+          passage: 'असोत असतील पाय पांगळे, तरी मनाला पंख आगळे |\nचढुनी जाऊ उंच हिमालय, जिद्द आमची सरेल का?\nअपंग आम्हा म्हणू नका !',
+          ans: 'जरी पायांनी चालता येत नसले, तरी आमच्या मनाला जिद्दीचे आणि आशेचे पंख आहेत. आम्ही हिमालयासारख्या उंच व कठीण आव्हानांवरही मात करून यशाचे शिखर गाठू शकतो. आमची जिद्द कधीही संपणार नाही. आपण दिव्यांग व्यक्तींशी सहानुभूतीने, प्रेमाने आणि आदराने वागले पाहिजे व त्यांना समान संधी दिली पाहिजे.'
+        },
+
+        // --- 8. जावयाची करामत ---
+        {
+          id: 'c8_v1', chId: 8, ch: '8. जावयाची करामत', area: 'गद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'विरुद्धार्थी शब्द लिहा: समाधान × _________',
+          ans: 'असमाधान'
+        },
+        {
+          id: 'c8_v2', chId: 8, ch: '8. जावयाची करामत', area: 'गद्य', sec: 'vsa', m: 1, obj: 'आकलन',
+          q: 'वाक्प्रचाराचा अर्थ लिहा: ‘पाचावर धारण बसणे’.',
+          ans: 'खूप घाबरणे.'
+        },
+        {
+          id: 'c8_m1', chId: 8, ch: '8. जावयाची करामत', area: 'गद्य', sec: 'mcq', m: 1, obj: 'आकलन',
+          q: '‘बेत करणे’ या वाक्प्रचाराचा अर्थ कोणता?',
+          opts: ['A) योजना आखणे', 'B) शिकार करणे', 'C) घाबरणे', 'D) उडी मारणे'],
+          ans: 'A) योजना आखणे'
+        },
+        {
+          id: 'c8_f1', chId: 8, ch: '8. जावयाची करामत', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: 'सासूबाईंनी काकवीचे मडके _________ च्या खोलीत ठेवले होते.',
+          ans: 'अडगळीच्या'
+        },
+
+        // --- 9. वाढती लोकसंख्या ---
+        {
+          id: 'c9_f1', chId: 9, ch: '9. वाढती लोकसंख्या', area: 'गद्य', sec: 'fib', m: 1, obj: 'आकलन',
+          q: 'वस्तूंची टंचाई निर्माण झाल्याने वस्तूंच्या किमतीत _________ होते.',
+          ans: 'वाढ (भाववाढ)'
+        },
+        {
+          id: 'c9_f2', chId: 9, ch: '9. वाढती लोकसंख्या', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: '11 जुलै हा दिवस _________ दिन म्हणून साजरा करतात.',
+          ans: 'जागतिक लोकसंख्या'
+        },
+        {
+          id: 'c9_m1', chId: 9, ch: '9. वाढती लोकसंख्या', area: 'गद्य', sec: 'mcq', m: 1, obj: 'आकलन',
+          q: 'लोकसंख्या नियंत्रणाचे एक महत्त्वाचे साधन कोणते आहे?',
+          opts: ['A) सण-उत्सव', 'B) कौटुंबिक नियोजन', 'C) जलसिंचन', 'D) संगणक शिक्षण'],
+          ans: 'B) कौटुंबिक नियोजन'
+        },
+        {
+          id: 'c9_s1', chId: 9, ch: '9. वाढती लोकसंख्या', area: 'गद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'पुढील उताऱ्याचे वाचन करून प्रश्नांची उत्तरे लिहा:\na) लोकसंख्यावाढीमुळे कोणकोणत्या समस्या निर्माण होतात?  b) मानवाच्या मूलभूत गरजा कोणत्या?',
+          passage: 'लोकसंख्यावाढीमुळे अन्न, वस्त्र, निवारा, हवा, पाणी, शिक्षण इत्यादी गरजांवर परिणाम होतो. मानवाला जीवन जगण्यासाठी पुरेसे व सकस अन्न मिळत नाही. प्रत्येक कुटुंबाला पुरेसा निवारा उपलब्ध होत नाही. त्यामुळे निवाऱ्याच्या अनेक समस्या निर्माण होत आहेत.',
+          ans: 'a) लोकसंख्यावाढीमुळे पुरेसे व सकस अन्न न मिळणे आणि निवाऱ्याच्या अनेक समस्या निर्माण होतात.  b) अन्न, वस्त्र आणि निवारा या मानवाच्या मूलभूत गरजा आहेत.'
+        },
+        {
+          id: 'c9_s2', chId: 9, ch: '9. वाढती लोकसंख्या', area: 'गद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'लोकसंख्या आणि पर्यावरण प्रदूषण यांचा कसा संबंध आहे?',
+          ans: 'लोकसंख्या वाढल्यामुळे जंगलतोड, वाहने व कचरा वाढतो. त्यामुळे हवा, पाणी आणि ध्वनी प्रदूषण वाढून पर्यावरणाचा समतोल बिघडतो.'
+        },
+
+        // --- 10. भलरी (क) ---
+        {
+          id: 'c10_m1', chId: 10, ch: '10. भलरी (क)', area: 'पद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'सळसळणारा _________ आणि खळखळणारे _________ .',
+          opts: ['A) ऊन, पाणी', 'B) पाऊस, वारा', 'C) वारा, पाणी', 'D) वारा, गारा'],
+          ans: 'C) वारा, पाणी'
+        },
+        {
+          id: 'c10_m2', chId: 10, ch: '10. भलरी (क)', area: 'पद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'भलरीची गीते कोणत्या काळात म्हटली जातात?',
+          opts: ['A) नवरात्री', 'B) सुगीच्या काळात', 'C) पावसाळ्यात', 'D) उन्हाळ्यात'],
+          ans: 'B) सुगीच्या काळात'
+        },
+        {
+          id: 'c10_s1', chId: 10, ch: '10. भलरी (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: '‘घाम मातीमध्ये गाळू’ यातून कोणता संदेश मिळतो?',
+          ans: 'शेतकरी शेतात अपार कष्ट व मेहनत करून घाम गाळतो, तेव्हाच शेतात भरपूर पीक येते. श्रम व मेहनतीचे महत्त्व हा संदेश यातून मिळतो.'
+        },
+        {
+          id: 'c10_s2', chId: 10, ch: '10. भलरी (क)', area: 'पद्य', sec: 'sa', m: 2, obj: 'ज्ञान',
+          q: 'समास म्हणजे काय? समासाचे मुख्य चार प्रकार लिहा.',
+          ans: 'शब्दांच्या एकत्रीकरणाने नवीन जोडशब्द तयार होण्याच्या प्रक्रियेस समास म्हणतात. चार प्रकार: 1) अव्ययीभाव 2) तत्पुरुष 3) द्वंद्व 4) बहुव्रीही.'
+        },
+
+        // --- 11. मनातले चांदणे ---
+        {
+          id: 'c11_v1', chId: 11, ch: '11. मनातले चांदणे', area: 'गद्य', sec: 'vsa', m: 1, obj: 'उपयोजन',
+          q: 'योग्य विरामचिन्हांचा वापर करून पुन्हा लिहा: “धावत का जावे सावकाश जावे”',
+          ans: '“धावत का जावे? सावकाश जावे.”'
+        },
+        {
+          id: 'c11_m1', chId: 11, ch: '11. मनातले चांदणे', area: 'गद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: '‘मनातलं चांदणं’ या पाठाचे लेखक कोण आहेत?',
+          opts: ['A) मधु मंगेश कर्णिक', 'B) स्वाती महाळंक', 'C) नारायण सुर्वे', 'D) डॉ. चित्रा नाईक'],
+          ans: 'A) मधु मंगेश कर्णिक'
+        },
+        {
+          id: 'c11_f1', chId: 11, ch: '11. मनातले चांदणे', area: 'गद्य', sec: 'fib', m: 1, obj: 'ज्ञान',
+          q: 'बल्लू सकाळी रोज _________ टाकत होता.',
+          ans: 'वर्तमानपत्रे'
+        },
+
+        // --- 12. वीर स्त्री रायबागन ---
+        {
+          id: 'c12_m1', chId: 12, ch: '12. वीर स्त्री रायबागन', area: 'गद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'शिवाजी महाराज _________ यांच्यासोबत फेरफटका मारत होते.',
+          opts: ['A) जिजाऊ', 'B) सैनिक', 'C) शेतकरी', 'D) तानाजी'],
+          ans: 'A) जिजाऊ'
+        },
+        {
+          id: 'c12_m2', chId: 12, ch: '12. वीर स्त्री रायबागन', area: 'गद्य', sec: 'mcq', m: 1, obj: 'ज्ञान',
+          q: 'रायबागन ही कोणाची पत्नी होती?',
+          opts: ['A) उदाराम देशमुख', 'B) तानाजी', 'C) संभाजी', 'D) शिवाजी'],
+          ans: 'A) उदाराम देशमुख'
+        },
+        {
+          id: 'c12_s1', chId: 12, ch: '12. वीर स्त्री रायबागन', area: 'गद्य', sec: 'sa', m: 2, obj: 'आकलन',
+          q: 'कोणी कोणास म्हटले ते लिहा: “आज तुमचा सत्कार करू न शकल्यामुळे आम्ही शर्मिंदे आहोत.”',
+          ans: 'हे वाक्य छत्रपती शिवाजी महाराजांनी वीर स्त्री रायबागन यांना म्हटले आहे.'
+        },
+        {
+          id: 'c12_s2', chId: 12, ch: '12. वीर स्त्री रायबागन', area: 'गद्य', sec: 'sa', m: 2, obj: 'ज्ञान',
+          q: 'शिवाजी महाराजांनी कारतलब खानाच्या सैन्याला कोठे व कसे घेरले?',
+          ans: 'शिवाजी महाराजांनी खानाच्या सैन्याला उंबरखिंडीत गाठण्याचा बेत केला आणि खिंडीच्या दोन्ही वाटा बंद करून चारी बाजूंनी घेरले.'
+        },
+
+        // --- 13. भाषिक कौशल्य (व्याकरण, गण, फलक वाचन, पत्रलेखन, चित्रवर्णन) ---
+        {
+          id: 'c13_s1', chId: 13, ch: '13. भाषिक कौशल्य', area: 'भाषिक कौशल्य', sec: 'sa', m: 2, obj: 'उपयोजन',
+          q: 'खालील चरणाचे गट करून लघु-गुरू चिन्हे द्या व गण ओळखा:\n“मना सज्जना भक्ती पंथेचि जावे।”',
+          ans: 'गट: मनास (U - U) | ज्जनाभ (U - U) | क्तीपंथे (- U U) | चिजावे (U - -) — एकूण मात्रा: 16.'
+        },
+        {
+          id: 'c13_s2', chId: 13, ch: '13. भाषिक कौशल्य', area: 'भाषिक कौशल्य', sec: 'sa', m: 2, obj: 'उपयोजन',
+          q: 'वाक्प्रचाराचा अर्थ सांगून वाक्यात उपयोग करा: 1) जीव भांड्यात पडणे  2) आकाश ठेंगणे होणे',
+          ans: '1) जीव भांड्यात पडणे (काळजी दूर होणे): हरवलेले पुस्तक सापडल्यावर माझा जीव भांड्यात पडला. 2) आकाश ठेंगणे होणे (खूप आनंद होणे): स्पर्धेत पहिला नंबर आल्यावर रोहनला आकाश ठेंगणे झाले.'
+        },
+        {
+          id: 'c13_s3', chId: 13, ch: '13. भाषिक कौशल्य', area: 'भाषिक कौशल्य', sec: 'sa', m: 2, obj: 'उपयोजन',
+          q: 'योग्य विरामचिन्हे घालून वाक्ये पुन्हा लिहा: 1) अरे वा किती छान प्रश्न आहे हा  2) गुरुजी मला सांगा ना ज्ञानी कसे व्हावे',
+          ans: '1) “अरे वा! किती छान प्रश्न आहे हा!”  2) “गुरुजी, मला सांगा ना, ज्ञानी कसे व्हावे?”'
+        },
+        {
+          id: 'c13_l1', chId: 13, ch: '13. भाषिक कौशल्य', area: 'भाषिक कौशल्य', sec: 'la', m: 4, obj: 'उपयोजन',
+          isPicture: true,
+          svg: SVG_BHIMGAD_BOARD,
+          q: 'खालील फलक लक्षपूर्वक पाहून प्रश्नांची उत्तरे लिहा:\n1) भीमगड प्राणीसंग्रहालय कोठे आहे?  2) प्राण्यांना बाहेरचे खाद्यपदार्थ का देऊ नयेत?  3) कचरा कोठे टाकावा?  4) प्राण्यांच्या पिंजऱ्यात हात घालण्यास मनाई का केली आहे?\n(किंवा) तुमच्या वाढदिवसानिमित्त मामांना आमंत्रित करण्यासाठी पत्र लिहा.',
+          ans: '1) भीमगड प्राणीसंग्रहालय खानापूर येथे आहे. 2) बाहेरचे खाद्यपदार्थ दिल्याने प्राण्यांचे आरोग्य बिघडू शकते. 3) कचरा नेहमी कचराकुंडीतच टाकावा. 4) प्राणी बिथरून इजा किंवा हल्ला करू शकतात म्हणून सुरक्षिततेसाठी पिंजऱ्यात हात घालण्यास मनाई केली आहे.'
+        },
+        {
+          id: 'c13_l2', chId: 13, ch: '13. भाषिक कौशल्य', area: 'भाषिक कौशल्य', sec: 'la', m: 4, obj: 'उपयोजन',
+          isPicture: true,
+          svg: SVG_MATDAN_POSTER,
+          q: 'खालील भित्तीपत्रक पाहून प्रश्नांची उत्तरे लिहा:\n1) मतदानाचे पात्र वय किती?  2) मतदान कोठे करतात?  3) मतदान का केले पाहिजे?  4) राष्ट्रीय मतदार दिन कधी साजरा करतात?',
+          ans: '1) मतदानाचे पात्र वय 18 वर्षे पूर्ण आहे. 2) मतदान केंद्रावर जाऊन मतदान करतात. 3) योग्य लोकप्रतिनिधी निवडण्यासाठी व लोकशाही बळकट करण्यासाठी मतदान केले पाहिजे. 4) राष्ट्रीय मतदार दिन 25 जानेवारी रोजी साजरा करतात.'
+        },
+        {
+          id: 'c13_l3', chId: 13, ch: '13. भाषिक कौशल्य', area: 'भाषिक कौशल्य', sec: 'la', m: 4, obj: 'उपयोजन',
+          isPicture: true,
+          svg: SVG_PARISHAR_POSTER,
+          q: 'खालील चित्र पाहून ‘परिसर संरक्षण’ या विषयावर 8 ते 10 ओळी तुमच्या शब्दांत लिहा.\n(किंवा) ‘शिक्षणाला वयाची मर्यादा नसते’ या विषयावर 8 ते 10 ओळींचा निबंध लिहा.',
+          ans: 'परिसर म्हणजे आपल्या आजूबाजूचा निसर्ग, झाडे, प्राणी, हवा, पाणी आणि जमीन होय. आपला परिसर स्वच्छ व सुंदर ठेवणे ही प्रत्येकाची जबाबदारी आहे. कचरा नेहमी कचराकुंडीत टाकावा व प्लास्टिकचा वापर टाळावा. जास्तीत जास्त झाडे लावून त्यांचे संगोपन करावे. पाणी वाचवावे व नद्या-तलाव स्वच्छ ठेवावेत. ‘स्वच्छ परिसर, सुंदर परिसर’ हा संदेश सर्वांनी आचरणात आणावा.'
         }
+      ];
+
+      /* =====================================================================
+         EXACT 40-MARK BLUEPRINT PLAN (Matches Uploaded Image 100%)
+         Total: 12(1M) + 10(2M) + 2(4M) = 24 Questions, 40 Marks
+         ===================================================================== */
+      var BP40_SLOTS = [
+        // chId, sec, m
+        { chId: 1, sec: 'fib', m: 1 }, { chId: 1, sec: 'sa', m: 2 },   // संतवाणी (क): 2Q, 3M
+        { chId: 2, sec: 'vsa', m: 1 }, { chId: 2, sec: 'sa', m: 2 },   // डॉ. मौलाना अबुल कलाम: 2Q, 3M
+        { chId: 3, sec: 'mcq', m: 1 }, { chId: 3, sec: 'vsa', m: 1 },  // तीन प्रश्न: 2Q, 2M
+        { chId: 4, sec: 'sa', m: 2 },  { chId: 4, sec: 'sa', m: 2 },   // क्षणात जिंकीन (क): 2Q, 4M
+        { chId: 5, sec: 'fib', m: 1 }, { chId: 5, sec: 'sa', m: 2 },   // आमची गोव्याची सहल: 2Q, 3M
+        { chId: 6, sec: 'vsa', m: 1 }, { chId: 6, sec: 'sa', m: 2 },   // वयाची अट नाही: 2Q, 3M
+        { chId: 7, sec: 'la', m: 4 },                                   // अपंग आम्हा म्हणू नका (क): 1Q, 4M
+        { chId: 8, sec: 'vsa', m: 1 }, { chId: 8, sec: 'vsa', m: 1 },  // जावयाची करामत: 2Q, 2M
+        { chId: 9, sec: 'fib', m: 1 }, { chId: 9, sec: 'sa', m: 2 },   // वाढती लोकसंख्या: 2Q, 3M
+        { chId: 10, sec: 'mcq', m: 1 }, { chId: 10, sec: 'sa', m: 2 }, // भलरी (क): 2Q, 3M
+        { chId: 11, sec: 'vsa', m: 1 },                                 // मनातले चांदणे: 1Q, 1M
+        { chId: 12, sec: 'mcq', m: 1 }, { chId: 12, sec: 'sa', m: 2 }, // वीर स्त्री रायबागन: 2Q, 3M
+        { chId: 13, sec: 'sa', m: 2 }, { chId: 13, sec: 'la', m: 4 }   // भाषिक कौशल्य: 2Q, 6M
+      ];
+
+      var CONFIGS = {
+        30: { marks: 30, totalQ: 19, time: '60 मिनिटे', counts: { mcq: 3, fib: 3, vsa: 4, sa: 8, la: 1 } },
+        40: { marks: 40, totalQ: 24, time: '90 मिनिटे', counts: { mcq: 3, fib: 3, vsa: 6, sa: 10, la: 2 } },
+        50: { marks: 50, totalQ: 29, time: '2 तास (120 मिनिटे)', counts: { mcq: 4, fib: 4, vsa: 6, sa: 12, la: 3 } }
       };
 
-      /* ============================================================
-         SOURCE LBA QUESTION BANK (CLASS 7 FL MARATHI — PART 2: CH 13 TO 26)
-         Strictly extracted from 7thFL-Marathi-LBA-Revised_1791440703.PDF
-         ============================================================ */
-      const SG_BANK = {
-        /* SECTION I: MCQs (1 Mark each) */
-        s1: [
-          { id: 'c13_m1', u: 13, q: '‘अमृतानुभव’ हा ग्रंथ कोणत्या संतांनी लिहिला?', opts: ['(अ) संत तुकाराम', '(ब) संत ज्ञानेश्वर', '(क) संत रामदास', '(ड) संत नामदेव'], a: '(ब) संत ज्ञानेश्वर' },
-          { id: 'c13_m2', u: 13, q: '‘वृक्षवल्ली आम्हा सोयरे’ हा अभंग कोणत्या संतांनी लिहिला?', opts: ['(अ) संत नामदेव', '(ब) संत तुकाराम', '(क) संत ज्ञानेश्वर', '(ड) संत रामदास'], a: '(ब) संत तुकाराम' },
-          { id: 'c13_m3', u: 13, q: '‘ज्ञानेश्वरी’ या ग्रंथाला असेही म्हणतात:', opts: ['(अ) चांगदेव पासष्टी', '(ब) अमृतानुभव', '(क) दासबोध', '(ड) भावार्थ दीपिका'], a: '(ड) भावार्थ दीपिका' },
-
-          { id: 'c15_m1', u: 15, q: 'प्रवाशाने राजाला एकूण किती प्रश्न विचारले?', opts: ['(अ) 1', '(ब) 3', '(क) 4', '(ड) 2'], a: '(ब) 3' },
-          { id: 'c15_m2', u: 15, q: 'राजाला त्याच्या प्रश्नांची अचूक उत्तरे कोणी दिली?', opts: ['(अ) प्रधानजी', '(ब) मेंढपाळाने', '(क) प्रवाशाने', '(ड) सरदाराने'], a: '(ब) मेंढपाळाने' },
-
-          { id: 'c16_m1', u: 16, q: 'भूपाळीचे गायन कोणत्या वेळी करतात?', opts: ['(अ) रात्री', '(ब) पहाटे', '(क) दुपारी', '(ड) संध्याकाळी'], a: '(ब) पहाटे' },
-
-          { id: 'c17_m1', u: 17, q: 'गोव्यातील प्रमुख नदी कोणती आहे?', opts: ['(अ) गंगा', '(ब) मलप्रभा', '(क) मांडवी', '(ड) कावेरी'], a: '(क) मांडवी' },
-          { id: 'c17_m2', u: 17, q: 'गोव्याला कोणाच्या राजवटीपासून स्वातंत्र्य मिळाले?', opts: ['(अ) पोर्तुगीज', '(ब) इंग्रज', '(क) डच', '(ड) फ्रेंच'], a: '(अ) पोर्तुगीज' },
-          { id: 'c17_m3', u: 17, q: 'दशावतार हा कोकणातील कोणता प्रकार आहे?', opts: ['(अ) नाट्यप्रकार', '(ब) समुद्रकिनारा', '(क) मसाला', '(ड) साप'], a: '(अ) नाट्यप्रकार' },
-
-          { id: 'c18_m1', u: 18, q: '‘वयाची अट नाही’ या पाठातील आजीचे नाव काय होते?', opts: ['(अ) कृष्णाक्का', '(ब) सुधा मूर्ती', '(क) मृणालिनी', '(ड) काशी'], a: '(अ) कृष्णाक्का' },
-          { id: 'c18_m2', u: 18, q: 'आजीने लेखिकेला गुरुदक्षिणा म्हणून काय दिले?', opts: ['(अ) पेन', '(ब) पुस्तक', '(क) फ्रॉकचे कापड', '(ड) साडी'], a: '(क) फ्रॉकचे कापड' },
-
-          { id: 'c20_m1', u: 20, q: '‘स्तुती’ या शब्दाचा योग्य अर्थ कोणता आहे?', opts: ['(अ) निंदा', '(ब) विद्या', '(क) प्रशंसा', '(ड) प्रार्थना'], a: '(क) प्रशंसा' },
-
-          { id: 'c21_m1', u: 21, q: 'लोकसंख्या नियंत्रणाचे एक महत्त्वाचे साधन कोणते आहे?', opts: ['(अ) सण-उत्सव', '(ब) कौटुंबिक नियोजन', '(क) जलसिंचन', '(ड) संगणक शिक्षण'], a: '(ब) कौटुंबिक नियोजन' },
-
-          { id: 'c22_m1', u: 22, q: '‘भलरी’ची गीते कोणत्या काळात म्हटली जातात?', opts: ['(अ) नवरात्रीत', '(ब) सुगीच्या काळात', '(क) पावसाळ्यात', '(ड) सणांमध्ये'], a: '(ब) सुगीच्या काळात' },
-
-          { id: 'c23_m1', u: 23, q: '‘मनातलं चांदणं’ या पाठाचे लेखक कोण आहेत?', opts: ['(अ) मधू मंगेश कर्णिक', '(ब) स्वाती महाळंक', '(क) नारायण सुर्वे', '(ड) डॉ. चित्रा नाईक'], a: '(अ) मधू मंगेश कर्णिक' },
-          { id: 'c23_m2', u: 23, q: 'बल्लू कोणत्या इयत्तेत शिकत होता?', opts: ['(अ) पाचवी', '(ब) सहावी', '(क) सातवी', '(ड) आठवी'], a: '(क) सातवी' },
-
-          { id: 'c24_m1', u: 24, q: 'रायबागन कोणाची पत्नी होती?', opts: ['(अ) उदाराम देशमुख', '(ब) तानाजी', '(क) संभाजी', '(ड) शिवाजी'], a: '(अ) उदाराम देशमुख' }
-        ],
-
-        /* SECTION II: Very Short Answer — FIB / True-False / 1-Sentence (1 Mark each) */
-        s2: [
-          { id: 'c13_v1', u: 13, subType: 'fib', q: 'रिकामी जागा भरा: ‘करुणाष्टके’ ____________ यांनी लिहिली.', a: 'संत रामदास' },
-          { id: 'c13_v2', u: 13, subType: 'one', q: 'संत ज्ञानेश्वर यांचे पूर्ण नाव काय होते?', a: 'ज्ञानेश्वर (ज्ञानदेव) विठ्ठलपंत कुलकर्णी.' },
-
-          { id: 'c14_v1', u: 14, subType: 'fib', q: 'रिकामी जागा भरा: स्वतंत्र भारताचे पहिले शिक्षणमंत्री ____________ होते.', a: 'डॉ. मौलाना अबुल कलाम आझाद' },
-          { id: 'c14_v2', u: 14, subType: 'fib', q: 'रिकामी जागा भरा: 1992 साली भारत सरकारने अबुल कलाम आझाद यांना ____________ हा पुरस्कार दिला.', a: 'भारतरत्न' },
-          { id: 'c14_v3', u: 14, subType: 'one', q: 'डॉ. अबुल कलाम आझाद यांनी सुरू केलेली दोन वृत्तपत्रे कोणती?', a: '‘अलहिलाल’ आणि ‘अलबलाघ’.' },
-
-          { id: 'c16_v1', u: 16, subType: 'one', q: '‘क्षणात जिंकीन’ या कवितेचे कवी कोण आहेत?', a: 'नारायण सुर्वे.' },
-          { id: 'c16_v2', u: 16, subType: 'tf', q: 'चूक की बरोबर ते लिहा: ‘मालकंस’ या शब्दाचा अर्थ संगीतातील एक राग असा होतो.', a: 'बरोबर' },
-
-          { id: 'c18_v1', u: 18, subType: 'fib', q: 'रिकामी जागा भरा: ‘कर्मवीर’ नावाच्या कन्नड साप्ताहिकात ____________ ही कादंबरी प्रसिद्ध होत होती.', a: 'काशीयात्रा' },
-          { id: 'c18_v2', u: 18, subType: 'one', q: '‘स्वावलंबी’ या शब्दाचा विरुद्धार्थी शब्द लिहा.', a: 'परावलंबी.' },
-
-          { id: 'c19_v1', u: 19, subType: 'tf', q: 'चूक की बरोबर ते लिहा: अपंग व्यक्तींमध्ये इतरांप्रमाणेच सर्व सामर्थ्य असते.', a: 'बरोबर' },
-          { id: 'c19_v2', u: 19, subType: 'one', q: 'कंसातील योग्य शब्द निवडा: कानाने ऐकू न येणे — ____________. (बहिरेपणा / मूकपणा)', a: 'बहिरेपणा.' },
-
-          { id: 'c21_v1', u: 21, subType: 'fib', q: 'रिकामी जागा भरा: 11 जुलै हा दिवस ____________ दिन म्हणून साजरा करतात.', a: 'जागतिक लोकसंख्या' },
-          { id: 'c21_v2', u: 21, subType: 'one', q: 'संपूर्ण विश्वाला भेडसावणारी प्रमुख समस्या कोणती आहे?', a: 'वाढती लोकसंख्या.' },
-
-          { id: 'c24_v1', u: 24, subType: 'one', q: 'शाहिस्तेखानाचा प्रबळ सरदार कोण होता?', a: 'करतलबखान.' },
-          { id: 'c24_v2', u: 24, subType: 'fib', q: 'रिकामी जागा भरा: शरण आलेल्या शत्रूला राजे ____________ लावत नाहीत.', a: 'हात' },
-
-          { id: 'c26_v1', u: 26, subType: 'one', q: 'सुनेला कोणता वेल लावायला सांगितला आहे?', a: 'कारल्याचा वेल.' },
-          { id: 'c26_v2', u: 26, subType: 'one', q: 'समानार्थी शब्द लिहा: ‘खग’ = ____________.', a: 'पक्षी.' }
-        ],
-
-        /* SECTION III: Application / Grammar & Vocabulary (1 Mark each) */
-        s3: [
-          { id: 'c20_a1', u: 20, q: 'वाक्प्रचाराचा अर्थ लिहा: ‘बेत करणे’.', a: 'योजना आखणे.' },
-          { id: 'c20_a2', u: 20, q: 'पुढील वाक्याचा प्रयोग ओळखा: “मुलीने चिंच खाल्ली.”', a: 'कर्मणी प्रयोग.' },
-          { id: 'c25_a1', u: 25, q: 'म्हण पूर्ण करा: घरोघरी मातीच्या ____________. (चुली / भांडी)', a: 'चुली.' },
-          { id: 'c25_a2', u: 25, q: 'शब्दकोडे ओळखा: “विना पंखांनी आकाशात उडतो, दोरी कापली की खाली पडतो.” सांगा पाहू मी कोण?', a: 'पतंग.' },
-          { id: 'c25_a3', u: 25, q: 'सामासिक शब्दाचा विग्रह लिहा: ‘प्रतिदिन’.', a: 'प्रत्येक दिवशी (अव्ययीभाव समास).' }
-        ],
-
-        /* SECTION IV: Short Answer — 2 to 3 Sentences (2 Marks each) */
-        s4: [
-          { id: 'c13_s1', u: 13, q: 'संत तुकाराम महाराजांच्या मते आपण वन आणि पशुपक्षी यांचे संरक्षण का केले पाहिजे?', a: 'वन आणि पशुपक्षी हे आपले सगेसोयरे आहेत. वनांमुळे हवा शुद्ध राहते व पाऊस पडतो, तर पशुपक्ष्यांच्या सुस्वराने मन आनंदित होते; म्हणून त्यांचे संरक्षण केले पाहिजे.' },
-          { id: 'c13_s2', u: 13, q: 'आपण सद्गुरू का केला पाहिजे असे संत ज्ञानेश्वर महाराज सांगतात?', a: 'सद्गुरू आपल्याला योग्य वाट दाखवतात, अडचणीच्या वेळी मार्गदर्शन करतात आणि मनातील इच्छा पूर्ण करण्याचे सामर्थ्य त्यांच्याकडे असते, म्हणून सद्गुरू केला पाहिजे.' },
-
-          { id: 'c14_s1', u: 14, q: 'इंग्रज सरकारने डॉ. अबुल कलाम आझाद यांना तुरुंगात का घातले? त्यांची मनापासून कोणती इच्छा होती?', a: 'आझाद यांनी स्वातंत्र्याच्या जनजागृतीसाठी देशभर दौरे काढून लोकजागृतीचे कार्य जोरात सुरू केले म्हणून इंग्रजांनी त्यांना तुरुंगात घातले. भारत एकसंध राहावा व जगात एकतेचे प्रतीक बनावा ही त्यांची इच्छा होती.' },
-          { id: 'c14_s2', u: 14, q: 'विधानार्थी वाक्य आणि प्रश्नार्थक वाक्य म्हणजे काय? प्रत्येकी एक उदाहरण द्या.', a: 'विधानार्थी वाक्य: ज्या वाक्यात केवळ विधान केलेले असते (उदा. मी अभ्यास करतो). प्रश्नार्थक वाक्य: ज्या वाक्यातून प्रश्न विचारला जातो (उदा. तू दररोज किती तास अभ्यास करतोस?).' },
-
-          { id: 'c15_s1', u: 15, q: 'प्रवाशाने विचारलेले कोणतेही दोन प्रश्न लिहा आणि संधी विग्रह करा: ‘निर्विकार’.', a: 'प्रश्न: (1) या देशाचा मध्यबिंदू कोणता? (2) आकाशात किती चांदण्या आहेत? संधी विग्रह: निर्विकार = निः + विकार.' },
-
-          { id: 'c16_s1', u: 16, q: '‘माथा टेकणे’ आणि ‘पैंज लावणे’ या वाक्प्रचारांचा अर्थ सांगून एकाचा वाक्यात उपयोग करा.', a: 'माथा टेकणे: नम्रपणे डोकं टेकणे / नमन करणे (वाक्य: आपण आपल्या मातृभूमीपुढे माथा टेकला पाहिजे). पैंज लावणे: स्पर्धा लावणे.' },
-
-          { id: 'c17_s1', u: 17, q: 'मुलांनी गोव्याच्या अभयारण्यात कोणकोणते वृक्ष व प्राणी पाहिले?', a: 'मुलांनी अभयारण्यात सागवान, जांभूळ, शिसम हे वृक्ष तसेच ससे, मोर, साळींदर, मुंगूस, वाघ, बिबट्या हे प्राणी व नाग, धामण, घोणस हे साप पाहिले.' },
-          { id: 'c17_s2', u: 17, q: 'आपण शैक्षणिक सहलीला का जावे? दोन कारणे लिहा.', a: 'सहलीमुळे वेगवेगळ्या ऐतिहासिक व निसर्गरम्य स्थळांची प्रत्यक्ष माहिती मिळते. तसेच तेथील संस्कृती, भाषा आणि भौगोलिक विविधतेचा परिचय होतो.' },
-
-          { id: 'c18_s1', u: 18, q: 'आजीने शिकण्याचा दृढ निश्चय का केला?', a: 'लेखिका बाहेरगावी गेल्यामुळे आजीला ‘काशीयात्रा’ कादंबरीचा अंक वाचता आला नाही. पैसे असूनही शिक्षणाअभावी आपण परावलंबी आहोत हे जाणवल्यामुळे स्वावलंबी होण्यासाठी आजीने शिकण्याचा दृढ निश्चय केला.' },
-          { id: 'c18_s2', u: 18, q: 'कोणी कोणास म्हटले ते लिहा: “हा नमस्कार माझ्या नातीला नाही, तर माझ्या गुरूला आहे.”', a: 'हे वाक्य आजीने (कृष्णाक्कांनी) आपली नात व शिक्षिका असलेल्या लेखिकेला (सुधा मूर्ती) दसऱ्याच्या दिवशी गुरुदक्षिणा देताना म्हटले.' },
-
-          { id: 'c19_s1', u: 19, q: '‘आम्हाला अपंग म्हणू नका’ असे दिव्यांग व्यक्ती का म्हणतात? त्यांच्याशी कसे वागले पाहिजे?', a: 'दिव्यांग व्यक्तींमध्येही इतरांप्रमाणेच जिद्द, आत्मविश्वास आणि कर्तृत्व असते, म्हणून त्यांना अपंग म्हणू नका असे ते म्हणतात. आपण त्यांच्याशी सहानुभूतीने, प्रेमाने आणि आदराने वागले पाहिजे.' },
-
-          { id: 'c20_s1', u: 20, q: 'जावईबुवांनी काकवी पिण्यासाठी कोणती युक्ती केली आणि ते पांढऱ्या अस्वलासारखे का दिसू लागले?', a: 'जावईबुवांनी मडक्याला सुईने छिद्र पाडून त्यातून काकवी पिण्याची युक्ती केली. अंगावर काकवी सांडल्यावर ते कणकेत / पांढऱ्या चादरीत लोळले गेले, त्यामुळे ते पांढऱ्या अस्वलासारखे दिसू लागले.' },
-
-          { id: 'c21_s1', u: 21, q: 'वाढत्या लोकसंख्येमुळे पर्यावरण आणि निवाऱ्यावर कोणता परिणाम होत आहे?', a: 'वाढत्या लोकसंख्येमुळे जंगलतोड होऊन नैसर्गिक संपत्ती कमी होत आहे व वायुप्रदूषण वाढत आहे. तसेच निवाऱ्याची समस्या निर्माण होऊन शहरांमध्ये झोपडपट्ट्या वाढत आहेत.' },
-
-          { id: 'c22_s1', u: 22, q: '‘घाम मातीमध्ये गाळू’ या ओळीतून कोणता संदेश मिळतो आणि ‘मोतीदाणा’ म्हणजे काय?', a: 'शेतकऱ्याने शेतात अहोरात्र कष्ट केल्याशिवाय समृद्ध पीक येत नाही, हा मेहनतीचा संदेश या ओळीतून मिळतो. ‘मोतीदाणा’ म्हणजे शेतात पिकलेले मोत्यांसारखे मौल्यवान धान्याचे दाणे होय.' },
-
-          { id: 'c23_s1', u: 23, q: 'बल्लूला दिवसा शाळेत जाणे का जमले नाही? तो आपले काम कसे करत असे?', a: 'बल्लूच्या घरची आर्थिक परिस्थिती गरीब होती; त्याला सकाळी वर्तमानपत्रे टाकण्याचे व इतर कामे करावी लागत, म्हणून दिवसा शाळेत जाणे जमले नाही. तो आपले काम अत्यंत प्रामाणिकपणे व बिनचूक करत असे.' },
-
-          { id: 'c24_s1', u: 24, q: 'कोणी कोणास म्हटले ते लिहा: (अ) “खानसाहेब, ताबडतोब तुमचा वकील तहासाठी पाठवा.” (ब) “असे धाडस तुमच्याशिवाय कोण करणार?”', a: '(अ) हे वाक्य रायबागनने करतलबखानाला म्हटले.\n(ब) हे वाक्य छत्रपती शिवाजी महाराजांनी वीर स्त्री रायबागन यांना म्हटले.' }
-        ],
-
-        /* SECTION V: Long Answer & Picture-Based Questions (4 Marks each) */
-        s5: [
-          {
-            id: 'c13_l1', u: 13,
-            q: '(अ) खालील अभंगाच्या ओळी पूर्ण करा:\nश्रीगुरू सारिखा असता __________________________\n__________________________ कोण करी.\n(ब) दिलेल्या ‘परिसर संरक्षण’ चित्राचे निरीक्षण करून परिसर स्वच्छ व हिरवागार ठेवण्याबद्दल 6 ते 8 ओळींत तुमचे विचार लिहा.',
-            svg: 'env_protect',
-            a: '(अ) श्रीगुरू सारिखा असता पाठीराखा । इतरांचा लेखा कोण करी ॥\n(ब) परिसर संरक्षण: परिसर म्हणजे आपल्या सभोवतालची झाडे, प्राणी, हवा, पाणी व जमीन होय. कचरा नेहमी कचरापेटीत टाकावा, प्लास्टिकचा वापर टाळून कापडी पिशव्या वापराव्यात. जास्तीत जास्त झाडे लावून त्यांची काळजी घ्यावी, पाणी वाचवावे आणि नद्या-तलाव स्वच्छ ठेवावेत. स्वच्छ परिसरामुळे आपले आरोग्य उत्तम राहते.'
-          },
-          {
-            id: 'c13_l2', u: 13,
-            q: '(अ) संत ज्ञानेश्वर किंवा संत तुकाराम महाराजांचा थोडक्यात परिचय लिहा.\n(ब) ‘गुरूचे महत्त्व’ तुमच्या शब्दांत 5 ते 6 ओळींत लिहा.',
-            a: '(अ) संत ज्ञानेश्वर (पूर्ण नाव: ज्ञानदेव विठ्ठलपंत कुलकर्णी, जन्म: आळंदी) यांनी ज्ञानेश्वरी (भावार्थ दीपिका), अमृतानुभव व चांगदेव पासष्टी हे ग्रंथ लिहिले. संत तुकाराम (पूर्ण नाव: तुकाराम बोल्होबा मोरे, जन्म: 1608 देहू) यांनी ‘अभंगाची गाथा’ रचली.\n(ब) गुरू हे आपल्या जीवनाचे खरे मार्गदर्शक असतात. चंदनाप्रमाणे स्वतः झिजून ते शिष्यांना ज्ञानरूपी सुगंध देतात व कठीण काळात योग्य वाट दाखवतात.'
-          },
-          {
-            id: 'c22_l1', u: 22,
-            q: '(अ) खालील चित्राचे निरीक्षण करा आणि सुगीच्या काळातील शेतकऱ्याचे कष्ट व निसर्गसौंदर्य यावर 6 ते 8 ओळींत वर्णन लिहा.\n(ब) ‘भलरी’ कवितेतून तुम्हाला काय शिकायला मिळते?',
-            svg: 'harvest_scene',
-            a: '(अ) हे चित्र सुगीच्या काळातील सुंदर शेताचे आहे. डोंगराआडून उगवणारा सूर्य, वाऱ्यावर डोलणारी पिके, धान्याची रास आणि शेतात राबणारा कष्टाळू शेतकरी यात दिसतो. शेतकरी आपल्या घामाने मातीतून सोने पिकवतो आणि सुगीच्या काळात आनंदाने भलरीची गाणी गातो.\n(ब) या कवितेतून कष्टाचे महत्त्व, निसर्गप्रेम आणि शेतकऱ्याच्या श्रमाबद्दल आदर बाळगण्याची शिकवण मिळते.'
-          },
-          {
-            id: 'c21_l1', u: 21,
-            q: '(अ) लोकसंख्येचा विस्फोट ही देशापुढील मोठी समस्या कशी बनली आहे? त्याचे युवकांवर व अन्नधान्यावर होणारे परिणाम लिहा.\n(ब) तुम्ही परगावी असल्याने सणाला येऊ शकत नाही, असे कळवणारे पत्र तुमच्या आईला लिहा.',
-            a: '(अ) वाढत्या लोकसंख्येमुळे अन्नधान्य, पाणी, निवारा, आरोग्य व शिक्षण या मूलभूत सुविधांवर प्रचंड ताण येत आहे. युवकांमध्ये बेरोजगारी वाढत असून पौष्टिक अन्नाचा तुटवडा निर्माण होत आहे.\n(ब) पत्रलेखन (2 गुण): तीर्थरूप आईस स.न.वि.वि., मी येथे सुखरूप आहे. कामाच्या निमित्ताने बाहेरगावी असल्याने या सणाला घरी येता येणार नाही, याची काळजी करू नये. ताई व दादास नमस्कार. तुझा/तुझी (नाव).'
-          }
-        ]
-      };
-
-      /* ============================================================
-         APPLICATION STATE & UTILITIES
-         ============================================================ */
-      const sgState = {
+      var state = {
         marks: 40,
-        activeTab: 'qp',
+        view: 'qp',
         paper: null
       };
 
-      function sgShuffle(arr) {
-        const copy = arr.slice();
-        for (let i = copy.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          const temp = copy[i];
+      function shuffle(arr) {
+        var copy = arr.slice();
+        for (var i = copy.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var tmp = copy[i];
           copy[i] = copy[j];
-          copy[j] = temp;
+          copy[j] = tmp;
         }
         return copy;
       }
 
-      function sgGeneratePaper() {
-        const cfg = SG_CONFIGS[sgState.marks];
-        const usedIds = new Set();
-
-        function pickSection(secKey, unitList) {
-          const pool = SG_BANK[secKey];
-          const picked = [];
-          unitList.forEach(function (uNum) {
-            const cands = sgShuffle(
-              pool.filter(function (item) {
-                return item.u === uNum && !usedIds.has(item.id);
-              })
-            );
-            if (cands.length > 0) {
-              usedIds.add(cands[0].id);
-              picked.push(cands[0]);
-            } else {
-              const fallback = sgShuffle(
-                pool.filter(function (item) { return !usedIds.has(item.id); })
-              );
-              if (fallback.length > 0) {
-                usedIds.add(fallback[0].id);
-                picked.push(fallback[0]);
-              }
-            }
-          });
-          return picked;
+      function pickFromPool(pool, count, usedIds) {
+        var shuffled = shuffle(pool);
+        var picked = [];
+        var usedCh = {};
+        for (var i = 0; i < shuffled.length && picked.length < count; i++) {
+          var item = shuffled[i];
+          if (!usedIds[item.id] && !usedCh[item.chId]) {
+            picked.push(item);
+            usedIds[item.id] = true;
+            usedCh[item.chId] = true;
+          }
         }
-
-        sgState.paper = {
-          s1: pickSection('s1', cfg.plan.s1),
-          s2: pickSection('s2', cfg.plan.s2),
-          s3: pickSection('s3', cfg.plan.s3),
-          s4: pickSection('s4', cfg.plan.s4),
-          s5: pickSection('s5', cfg.plan.s5)
-        };
-        sgRender();
+        for (var k = 0; k < shuffled.length && picked.length < count; k++) {
+          var item2 = shuffled[k];
+          if (!usedIds[item2.id]) {
+            picked.push(item2);
+            usedIds[item2.id] = true;
+          }
+        }
+        return picked;
       }
 
-      function sgEsc(str) {
-        return String(str)
+      function generatePaper() {
+        var cfg = CONFIGS[state.marks];
+        var sections = { mcq: [], fib: [], vsa: [], sa: [], la: [] };
+        var usedIds = {};
+
+        if (state.marks === 40) {
+          // Exact 40-mark Blueprint generation matching uploaded image
+          BP40_SLOTS.forEach(function (slot) {
+            var candidates = shuffle(BANK.filter(function (q) {
+              return q.chId === slot.chId && q.sec === slot.sec && q.m === slot.m && !usedIds[q.id];
+            }));
+            if (candidates.length === 0) {
+              candidates = shuffle(BANK.filter(function (q) {
+                return q.chId === slot.chId && q.m === slot.m && !usedIds[q.id];
+              }));
+            }
+            if (candidates.length > 0) {
+              var chosen = candidates[0];
+              usedIds[chosen.id] = true;
+              sections[slot.sec].push(chosen);
+            }
+          });
+        } else {
+          // 30-mark or 50-mark balanced non-repeating generation
+          ['mcq', 'fib', 'vsa', 'sa', 'la'].forEach(function (secKey) {
+            var pool = BANK.filter(function (q) { return q.sec === secKey; });
+            sections[secKey] = pickFromPool(pool, cfg.counts[secKey], usedIds);
+          });
+        }
+
+        state.paper = {
+          marks: cfg.marks,
+          totalQ: cfg.totalQ,
+          mcq: sections.mcq,
+          fib: sections.fib,
+          vsa: sections.vsa,
+          sa: sections.sa,
+          la: sections.la
+        };
+        render();
+      }
+
+      function esc(str) {
+        return String(str || '')
           .replace(/&/g, '&amp;')
           .replace(/</g, '&lt;')
           .replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;');
       }
 
-      function sgFormatLines(text) {
-        return sgEsc(text).replace(/\n/g, '<br>');
+      function getHeaderData() {
+        return {
+          school: document.getElementById('sg_sa2_school').value.trim() || 'सरकारी मराठी उच्च प्राथमिक शाळा',
+          exam: document.getElementById('sg_sa2_exam').value.trim() || 'द्वितीय संकलनात्मक मूल्यमापन (SA-2)',
+          year: document.getElementById('sg_sa2_year').value.trim() || '2026-27',
+          date: document.getElementById('sg_sa2_date').value.trim() || '___ / ___ / 2027',
+          time: document.getElementById('sg_sa2_time').value.trim() || CONFIGS[state.marks].time
+        };
       }
 
-      function sgRuledLines(count) {
-        let html = '<div class="sg_sa2_ans_lines_box">';
-        for (let i = 0; i < count; i++) {
-          html += '<div class="sg_sa2_ruled_line"></div>';
+      function makeLines(count) {
+        var html = '<div class="sg_sa2_lines_wrap">';
+        for (var i = 0; i < count; i++) {
+          html += '<div class="sg_sa2_ans_line"></div>';
         }
         html += '</div>';
         return html;
       }
 
-      function sgBuildHeader(docTypeLabel, showStudentRow) {
-        const school = sgEsc(document.getElementById('sg_sa2_school_input').value || 'शाळेचे नाव');
-        const exam = sgEsc(document.getElementById('sg_sa2_exam_input').value || 'द्वितीय संकलनात्मक मूल्यमापन (SA-2)');
-        const year = sgEsc(document.getElementById('sg_sa2_year_input').value || '2026-27');
-        const date = sgEsc(document.getElementById('sg_sa2_date_input').value || '____ / ____ / 2027');
-        const time = sgEsc(document.getElementById('sg_sa2_time_input').value || '90 मिनिटे');
+      function buildHeaderHTML(modeTitle) {
+        var h = getHeaderData();
+        var html =
+          '<div class="sg_sa2_paper_header">' +
+          '<div class="sg_sa2_school_title">' + esc(h.school) + '</div>' +
+          '<div class="sg_sa2_exam_subtitle">' + esc(h.exam) + ' — ' + esc(h.year) + (modeTitle ? ' (' + esc(modeTitle) + ')' : '') + '</div>' +
+          '<div class="sg_sa2_meta_grid">' +
+          '<div>इयत्ता: 7वी</div>' +
+          '<div>विषय: मराठी (प्रथम भाषा)</div>' +
+          '<div>एकूण गुण: ' + state.paper.marks + '</div>' +
+          '<div>वेळ: ' + esc(h.time) + '</div>' +
+          '<div>दिनांक: ' + esc(h.date) + '</div>' +
+          '<div>एकूण प्रश्न: ' + state.paper.totalQ + '</div>' +
+          '</div>';
 
-        let html = '<div class="sg_sa2_exam_header">';
-        html += '<div class="sg_sa2_school_title">' + school + '</div>';
-        html += '<div class="sg_sa2_exam_title">' + exam + ' (' + year + ') — ' + docTypeLabel + '</div>';
-        html += '<div class="sg_sa2_meta_row">';
-        html += '<span>इयत्ता: 7 वी</span>';
-        html += '<span>विषय: मराठी (प्रथम भाषा)</span>';
-        html += '<span>एकूण गुण: ' + sgState.marks + '</span>';
-        html += '<span>वेळ: ' + time + '</span>';
-        html += '<span>दिनांक: ' + date + '</span>';
-        html += '</div>';
-        if (showStudentRow) {
-          html += '<div class="sg_sa2_student_row">';
-          html += '<span>विद्यार्थ्याचे नाव: ________________________________________</span>';
-          html += '<span>हजेरी क्र.: ________</span>';
-          html += '</div>';
+        if (state.view === 'qca') {
+          html +=
+            '<div class="sg_sa2_student_info">' +
+            '<div>विद्यार्थ्याचे नाव: ________________________________________</div>' +
+            '<div>हजेरी क्र.: ____________</div>' +
+            '</div>';
         }
         html += '</div>';
+
+        if (state.view === 'qp' || state.view === 'qca') {
+          html +=
+            '<div class="sg_sa2_instructions">' +
+            '<strong>विद्यार्थ्यांना सूचना:</strong> 1. प्रश्न व्यवस्थित वाचा व उत्तरे लिहा. 2. लेखन शुद्ध व स्पष्ट असावे. 3. प्रश्न संख्या स्पष्टपणे लिहून संबंधित उत्तरे लिहावीत.' +
+            '</div>';
+        }
         return html;
       }
 
-      /* ============================================================
-         RENDER: QUESTION PAPER (WITH OR WITHOUT ANSWER LINES)
-         ============================================================ */
-      function sgRenderQuestionPaper(withLines) {
-        const p = sgState.paper;
-        const label = withLines ? 'प्रश्न व उत्तरपत्रिका' : 'प्रश्नपत्रिका';
-        let html = sgBuildHeader(label, true);
-        let qNum = 1;
+      function renderQuestionPaper(withLines) {
+        var p = state.paper;
+        var qNum = 1;
+        var html = buildHeaderHTML(withLines ? 'प्रश्न व उत्तरपत्रिका' : '');
 
-        const sections = [
-          { key: 's1', roman: 'विभाग I', title: 'योग्य पर्याय निवडून लिहा (बहुपर्यायी प्रश्न).', perMark: 1, items: p.s1 },
-          { key: 's2', roman: 'विभाग II', title: 'रिकाम्या जागा भरा / चूक की बरोबर / एका वाक्यात उत्तरे लिहा.', perMark: 1, items: p.s2 },
-          { key: 's3', roman: 'विभाग III', title: 'लघुत्तरी / उपयोजन व व्याकरण आधारित प्रश्नांची उत्तरे लिहा.', perMark: 1, items: p.s3 },
-          { key: 's4', roman: 'विभाग IV', title: 'खालील प्रश्नांची दोन वाक्यांत उत्तरे लिहा.', perMark: 2, items: p.s4 },
-          { key: 's5', roman: 'विभाग V', title: 'खालील दीर्घोत्तरी / चित्रावर आधारित प्रश्नांची सविस्तर उत्तरे लिहा.', perMark: 4, items: p.s5 }
-        ];
-
-        sections.forEach(function (sec) {
-          const startQ = qNum;
-          const endQ = qNum + sec.items.length - 1;
-          const secMarks = sec.items.length * sec.perMark;
-
-          html += '<div class="sg_sa2_q_section">';
-          html += '<div class="sg_sa2_q_sec_title">';
-          html += '<span>' + sec.roman + ' (प्र. ' + startQ + ' ते ' + endQ + ') : ' + sec.title + '</span>';
-          html += '<span class="sg_sa2_q_sec_marks">' + sec.items.length + ' × ' + sec.perMark + ' = ' + secMarks + ' गुण</span>';
+        // Q I: MCQ
+        html +=
+          '<div class="sg_sa2_section_head">' +
+          '<span>प्र. I. खालील बहुपर्यायी प्रश्नांसाठी योग्य पर्याय निवडून उत्तरे लिहा.</span>' +
+          '<span class="sg_sa2_sec_marks">(' + p.mcq.length + ' × 1 = ' + p.mcq.length + ' गुण)</span>' +
+          '</div>';
+        p.mcq.forEach(function (item) {
+          html += '<div class="sg_sa2_q_item">';
+          html += '<div class="sg_sa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
+          html += '<div class="sg_sa2_options_grid">';
+          item.opts.forEach(function (opt) {
+            html += '<div>' + esc(opt) + '</div>';
+          });
           html += '</div>';
+          if (withLines) {
+            html += '<div class="sg_sa2_ans_inline"><span>उत्तर:</span><div class="sg_sa2_ans_inline_rule"></div></div>';
+          }
+          html += '</div>';
+          qNum++;
+        });
 
-          sec.items.forEach(function (item) {
-            html += '<div class="sg_sa2_q_block">';
-            html += '<div class="sg_sa2_q_text"><span class="sg_sa2_q_num">' + qNum + '.</span> ' + sgFormatLines(item.q) + '</div>';
+        // Q II: FIB / True-False
+        html +=
+          '<div class="sg_sa2_section_head">' +
+          '<span>प्र. II. रिकाम्या जागी योग्य शब्द भरा.</span>' +
+          '<span class="sg_sa2_sec_marks">(' + p.fib.length + ' × 1 = ' + p.fib.length + ' गुण)</span>' +
+          '</div>';
+        p.fib.forEach(function (item) {
+          html += '<div class="sg_sa2_q_item">';
+          html += '<div class="sg_sa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) {
+            html += '<div class="sg_sa2_ans_inline"><span>उत्तर:</span><div class="sg_sa2_ans_inline_rule"></div></div>';
+          }
+          html += '</div>';
+          qNum++;
+        });
 
-            if (item.svg && SG_DIAGRAMS[item.svg]) {
-              html += '<div class="sg_sa2_svg_wrap">' + SG_DIAGRAMS[item.svg] + '</div>';
-            }
+        // Q III: VSA / Grammar / Language Tasks
+        html +=
+          '<div class="sg_sa2_section_head">' +
+          '<span>प्र. III. सूचनेप्रमाणे लिहा / व्याकरण व भाषाकृती सोडवा.</span>' +
+          '<span class="sg_sa2_sec_marks">(' + p.vsa.length + ' × 1 = ' + p.vsa.length + ' गुण)</span>' +
+          '</div>';
+        p.vsa.forEach(function (item) {
+          html += '<div class="sg_sa2_q_item">';
+          html += '<div class="sg_sa2_q_text">' + qNum + '. ' + esc(item.q) + '</div>';
+          if (withLines) {
+            html += makeLines(2);
+          }
+          html += '</div>';
+          qNum++;
+        });
 
-            if (sec.key === 's1' && item.opts) {
-              html += '<div class="sg_sa2_mcq_grid">';
-              item.opts.forEach(function (opt) { html += '<div>' + sgEsc(opt) + '</div>'; });
-              html += '</div>';
-              if (withLines) {
-                html += '<div class="sg_sa2_ans_mcq_line">उत्तर: ( ____ ) ______________________________________________________</div>';
-              }
-            } else if (withLines) {
-              if (sec.key === 's2') {
-                html += sgRuledLines((item.subType === 'fib' || item.subType === 'tf') ? 1 : 2);
-              } else if (sec.key === 's3') {
-                html += sgRuledLines(2);
-              } else if (sec.key === 's4') {
-                html += sgRuledLines(4);
-              } else if (sec.key === 's5') {
-                html += sgRuledLines(8);
-              }
-            }
+        // Q IV: SA (2 Marks)
+        html +=
+          '<div class="sg_sa2_section_head">' +
+          '<span>प्र. IV. खालील प्रश्नांची दोन ते तीन वाक्यांत उत्तरे लिहा.</span>' +
+          '<span class="sg_sa2_sec_marks">(' + p.sa.length + ' × 2 = ' + (p.sa.length * 2) + ' गुण)</span>' +
+          '</div>';
+        p.sa.forEach(function (item) {
+          html += '<div class="sg_sa2_q_item">';
+          html += '<div class="sg_sa2_q_text">' + qNum + '. ' + esc(item.q).replace(/\n/g, '<br/>') + '</div>';
+          if (item.passage) {
+            html += '<div class="sg_sa2_passage_box">' + esc(item.passage).replace(/\n/g, '<br/>') + '</div>';
+          }
+          if (withLines) {
+            html += makeLines(4);
+          }
+          html += '</div>';
+          qNum++;
+        });
 
-            html += '</div>';
+        // Q V: LA / Picture-Based (4 Marks)
+        html +=
+          '<div class="sg_sa2_section_head">' +
+          '<span>प्र. V. खालील प्रश्नांची सविस्तर 7 ते 8 ओळींत उत्तरे लिहा.</span>' +
+          '<span class="sg_sa2_sec_marks">(' + p.la.length + ' × 4 = ' + (p.la.length * 4) + ' गुण)</span>' +
+          '</div>';
+        p.la.forEach(function (item) {
+          html += '<div class="sg_sa2_q_item">';
+          html += '<div class="sg_sa2_q_text">' + qNum + '. ' + esc(item.q).replace(/\n/g, '<br/>') + '</div>';
+          if (item.passage) {
+            html += '<div class="sg_sa2_passage_box">' + esc(item.passage).replace(/\n/g, '<br/>') + '</div>';
+          }
+          if (item.isPicture && item.svg) {
+            html += '<div class="sg_sa2_svg_box">' + item.svg + '</div>';
+          }
+          if (withLines) {
+            html += makeLines(8);
+          }
+          html += '</div>';
+          qNum++;
+        });
+
+        html += '<div class="sg_sa2_watermark_preview">SmartGuruji</div>';
+        return html;
+      }
+
+      function renderAnswerKey() {
+        var p = state.paper;
+        var qNum = 1;
+        var html = buildHeaderHTML('उत्तरसूची');
+
+        function appendSec(title, arr, marksEach) {
+          html +=
+            '<div class="sg_sa2_section_head">' +
+            '<span>' + title + '</span>' +
+            '<span class="sg_sa2_sec_marks">(' + arr.length + ' × ' + marksEach + ' = ' + (arr.length * marksEach) + ' गुण)</span>' +
+            '</div>';
+          arr.forEach(function (item) {
+            html +=
+              '<div class="sg_sa2_ak_item">' +
+              '<div class="sg_sa2_ak_q">प्र. ' + qNum + '. ' + esc(item.q).replace(/\n/g, ' ') + '</div>' +
+              '<div class="sg_sa2_ak_a">उत्तर: ' + esc(item.ans) + '</div>' +
+              '</div>';
             qNum++;
           });
-
-          html += '</div>';
-        });
-
-        html += '<div class="sg_sa2_watermark_screen">SmartGuruji</div>';
-        return html;
-      }
-
-      /* ============================================================
-         RENDER: ANSWER KEY
-         ============================================================ */
-      function sgRenderAnswerKey() {
-        const p = sgState.paper;
-        let html = sgBuildHeader('आदर्श उत्तरसूची (Answer Key)', false);
-        let qNum = 1;
-
-        const sections = [
-          { roman: 'विभाग I : बहुपर्यायी प्रश्न (MCQ)', perMark: 1, items: p.s1 },
-          { roman: 'विभाग II : अतिलघुत्तरी प्रश्न', perMark: 1, items: p.s2 },
-          { roman: 'विभाग III : उपयोजन व व्याकरण प्रश्न', perMark: 1, items: p.s3 },
-          { roman: 'विभाग IV : लघुत्तरी प्रश्न (2 गुण)', perMark: 2, items: p.s4 },
-          { roman: 'विभाग V : दीर्घोत्तरी व चित्रवर्णन (4 गुण)', perMark: 4, items: p.s5 }
-        ];
-
-        sections.forEach(function (sec) {
-          const secMarks = sec.items.length * sec.perMark;
-          html += '<div class="sg_sa2_q_section">';
-          html += '<div class="sg_sa2_q_sec_title">';
-          html += '<span>' + sec.roman + '</span>';
-          html += '<span class="sg_sa2_q_sec_marks">' + sec.items.length + ' × ' + sec.perMark + ' = ' + secMarks + ' गुण</span>';
-          html += '</div>';
-
-          sec.items.forEach(function (item) {
-            html += '<div class="sg_sa2_ak_item">';
-            html += '<div class="sg_sa2_ak_q">प्र. ' + qNum + ' (' + SG_UNITS[item.u].name + '): ' + sgFormatLines(item.q) + '</div>';
-            html += '<div class="sg_sa2_ak_a"><strong>उत्तर:</strong> ' + sgFormatLines(item.a) + '</div>';
-            html += '</div>';
-            qNum++;
-          });
-
-          html += '</div>';
-        });
-
-        html += '<div class="sg_sa2_watermark_screen">SmartGuruji</div>';
-        return html;
-      }
-
-      /* ============================================================
-         RENDER: TOPIC-WISE, SECTION-WISE, MARKS-WISE & CONTENT-AREA BLUEPRINT
-         ============================================================ */
-      function sgRenderBlueprint() {
-        const cfg = SG_CONFIGS[sgState.marks];
-        const p = sgState.paper;
-        let html = sgBuildHeader('संविधान तक्ता (BLUE PRINT)', false);
-
-        /* Table 1: Topic-wise & Section-wise Marks Distribution */
-        html += '<div class="sg_sa2_bp_heading">1. घटकानुसार व विभागनिहाय गुणविभागणी (Topic-wise & Section-wise Blueprint)</div>';
-        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table">';
-        html += '<thead><tr>';
-        html += '<th>पाठ क्र.</th><th>घटक (पाठ / कविता)</th><th>अभ्यासक्षेत्र</th><th>वि. I (1M)</th><th>वि. II (1M)</th><th>वि. III (1M)</th><th>वि. IV (2M)</th><th>वि. V (4M)</th><th>एकूण प्रश्न</th><th>एकूण गुण</th>';
-        html += '</tr></thead><tbody>';
-
-        let gQ = 0, gM = 0;
-        const cT = { s1: 0, s2: 0, s3: 0, s4: 0, s5: 0 };
-        const areaMap = { 'गद्य विभाग': { q: 0, m: 0 }, 'पद्य विभाग': { q: 0, m: 0 }, 'भाषिक कौशल्य व व्याकरण': { q: 0, m: 0 } };
-
-        for (let u = 13; u <= 26; u++) {
-          const n1 = p.s1.filter(function (x) { return x.u === u; }).length;
-          const n2 = p.s2.filter(function (x) { return x.u === u; }).length;
-          const n3 = p.s3.filter(function (x) { return x.u === u; }).length;
-          const n4 = p.s4.filter(function (x) { return x.u === u; }).length;
-          const n5 = p.s5.filter(function (x) { return x.u === u; }).length;
-
-          cT.s1 += n1; cT.s2 += n2; cT.s3 += n3; cT.s4 += n4; cT.s5 += n5;
-          const rQ = n1 + n2 + n3 + n4 + n5;
-          const rM = n1 + n2 + n3 + (n4 * 2) + (n5 * 4);
-          gQ += rQ; gM += rM;
-
-          const area = SG_UNITS[u].area;
-          areaMap[area].q += rQ;
-          areaMap[area].m += rM;
-
-          html += '<tr>';
-          html += '<td>' + u + '</td>';
-          html += '<td class="sg_sa2_td_left">' + SG_UNITS[u].name + '</td>';
-          html += '<td>' + area + '</td>';
-          html += '<td>' + (n1 ? n1 : '-') + '</td>';
-          html += '<td>' + (n2 ? n2 : '-') + '</td>';
-          html += '<td>' + (n3 ? n3 : '-') + '</td>';
-          html += '<td>' + (n4 ? n4 + ' (' + (n4 * 2) + ')' : '-') + '</td>';
-          html += '<td>' + (n5 ? n5 + ' (' + (n5 * 4) + ')' : '-') + '</td>';
-          html += '<td><strong>' + rQ + '</strong></td>';
-          html += '<td><strong>' + rM + '</strong></td>';
-          html += '</tr>';
         }
 
-        html += '<tr class="sg_sa2_total_row">';
-        html += '<td colspan="3" class="sg_sa2_td_left">एकूण (Total)</td>';
-        html += '<td>' + cT.s1 + '</td><td>' + cT.s2 + '</td><td>' + cT.s3 + '</td>';
-        html += '<td>' + cT.s4 + ' (' + (cT.s4 * 2) + ')</td><td>' + cT.s5 + ' (' + (cT.s5 * 4) + ')</td>';
-        html += '<td>' + gQ + '</td><td>' + gM + '</td>';
-        html += '</tr></tbody></table></div>';
+        appendSec('प्र. I. बहुपर्यायी प्रश्न', p.mcq, 1);
+        appendSec('प्र. II. रिकाम्या जागा भरा', p.fib, 1);
+        appendSec('प्र. III. सूचनेप्रमाणे लिहा / व्याकरण व भाषाकृती', p.vsa, 1);
+        appendSec('प्र. IV. लघुत्तरी प्रश्न (2 गुण)', p.sa, 2);
+        appendSec('प्र. V. दीर्घोत्तरी / चित्रावर आधारित प्रश्न (4 गुण)', p.la, 4);
 
-        /* Table 2: Content-Area Wise Summary */
-        html += '<div class="sg_sa2_bp_heading">2. अभ्यासक्षेत्रानुसार गुण विभागणी (Content Area-wise Weightage)</div>';
-        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table">';
-        html += '<thead><tr><th>अभ्यासक्षेत्र (Content Area)</th><th>एकूण प्रश्न</th><th>एकूण गुण</th><th>टक्केवारी (%)</th></tr></thead><tbody>';
-        Object.keys(areaMap).forEach(function (k) {
-          const pct = Math.round((areaMap[k].m / cfg.marks) * 100);
-          html += '<tr><td class="sg_sa2_td_left">' + k + '</td><td>' + areaMap[k].q + '</td><td>' + areaMap[k].m + '</td><td>' + pct + '%</td></tr>';
-        });
-        html += '<tr class="sg_sa2_total_row"><td class="sg_sa2_td_left">एकूण (Total)</td><td>' + gQ + '</td><td>' + gM + '</td><td>100%</td></tr>';
-        html += '</tbody></table></div>';
-
-        /* Table 3: Objective-wise Summary */
-        html += '<div class="sg_sa2_bp_heading">3. उद्दिष्टनिहाय गुण विभागणी (Objective-wise Weightage)</div>';
-        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table">';
-        html += '<thead><tr><th>उद्दिष्ट (Objective)</th><th>प्रश्नांची संख्या</th><th>एकूण गुण</th><th>टक्केवारी (%)</th></tr></thead><tbody>';
-        let oQ = 0, oM = 0;
-        cfg.objectives.forEach(function (o) {
-          oQ += o.q; oM += o.m;
-          html += '<tr><td class="sg_sa2_td_left">' + o.name + '</td><td>' + o.q + '</td><td>' + o.m + '</td><td>' + Math.round((o.m / cfg.marks) * 100) + '%</td></tr>';
-        });
-        html += '<tr class="sg_sa2_total_row"><td class="sg_sa2_td_left">एकूण (Total)</td><td>' + oQ + '</td><td>' + oM + '</td><td>100%</td></tr>';
-        html += '</tbody></table></div>';
-
-        html += '<div class="sg_sa2_watermark_screen">SmartGuruji</div>';
+        html += '<div class="sg_sa2_watermark_preview">SmartGuruji</div>';
         return html;
       }
 
-      function sgRender() {
-        const container = document.getElementById('sg_sa2_output_sheet');
-        const cfg = SG_CONFIGS[sgState.marks];
-        document.getElementById('sg_sa2_paper_badge').textContent = cfg.summaryText;
-        if (!sgState.paper) return;
+      function renderBlueprint() {
+        var p = state.paper;
+        var allItems = []
+          .concat(p.mcq, p.fib, p.vsa, p.sa, p.la);
+        var totalM = p.marks;
+        var totalQ = allItems.length;
 
-        if (sgState.activeTab === 'qp') container.innerHTML = sgRenderQuestionPaper(false);
-        else if (sgState.activeTab === 'qp_lines') container.innerHTML = sgRenderQuestionPaper(true);
-        else if (sgState.activeTab === 'ak') container.innerHTML = sgRenderAnswerKey();
-        else if (sgState.activeTab === 'bp') container.innerHTML = sgRenderBlueprint();
+        function groupBy(keyFn) {
+          var map = {};
+          allItems.forEach(function (item) {
+            var k = keyFn(item);
+            if (!map[k]) map[k] = { q: 0, m: 0, m1: 0, m2: 0, m4: 0 };
+            map[k].q += 1;
+            map[k].m += item.m;
+            if (item.m === 1) map[k].m1 += 1;
+            else if (item.m === 2) map[k].m2 += 1;
+            else if (item.m === 4) map[k].m4 += 1;
+          });
+          return map;
+        }
+
+        var html = buildHeaderHTML('संविधान तक्ता — ब्लूप्रिंट');
+
+        // 1. Topic / Chapter-wise Table (घटकानुसार गुणविभागणी)
+        var chMap = groupBy(function (it) { return it.ch; });
+        var chKeys = Object.keys(chMap).sort(function (a, b) {
+          return (parseInt(a, 10) || 0) - (parseInt(b, 10) || 0);
+        });
+        html += '<div class="sg_sa2_bp_title">1. घटकानुसार गुणविभागणी (Topic / Chapter-wise Blueprint)</div>';
+        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table"><thead><tr>' +
+          '<th>घटक (पाठाचे नाव)</th><th>1 गुण</th><th>2 गुण</th><th>4 गुण</th><th>एकूण प्रश्न</th><th>एकूण गुण</th>' +
+          '</tr></thead><tbody>';
+        chKeys.forEach(function (c) {
+          var rec = chMap[c];
+          html += '<tr><td>' + esc(c) + '</td><td>' + rec.m1 + '</td><td>' + rec.m2 + '</td><td>' + rec.m4 + '</td><td>' + rec.q + '</td><td>' + rec.m + '</td></tr>';
+        });
+        html += '<tr class="sg_sa2_total_row"><td>एकूण</td><td>' + (p.mcq.length + p.fib.length + p.vsa.length) + '</td><td>' + p.sa.length + '</td><td>' + p.la.length + '</td><td>' + totalQ + '</td><td>' + totalM + '</td></tr>';
+        html += '</tbody></table></div>';
+
+        // 2. Section-wise & Marks-wise Table
+        html += '<div class="sg_sa2_bp_title">2. विभागनिहाय व गुणनिहाय रचना (Section-wise &amp; Marks-wise)</div>';
+        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table"><thead><tr>' +
+          '<th>विभाग व प्रश्नप्रकार</th><th>प्रश्न संख्या</th><th>प्रत्येकी गुण</th><th>एकूण गुण</th><th>टक्केवारी</th>' +
+          '</tr></thead><tbody>';
+        var secList = [
+          { name: 'प्र. I: बहुपर्यायी प्रश्न (MCQ)', q: p.mcq.length, each: 1 },
+          { name: 'प्र. II: रिकाम्या जागा भरा', q: p.fib.length, each: 1 },
+          { name: 'प्र. III: सूचनेप्रमाणे लिहा / व्याकरण व भाषाकृती', q: p.vsa.length, each: 1 },
+          { name: 'प्र. IV: लघुत्तरी प्रश्न (दोन वाक्यांत उत्तरे)', q: p.sa.length, each: 2 },
+          { name: 'प्र. V: दीर्घोत्तरी / चित्रावर आधारित प्रश्न', q: p.la.length, each: 4 }
+        ];
+        secList.forEach(function (s) {
+          var sm = s.q * s.each;
+          var pct = Math.round((sm / totalM) * 100);
+          html += '<tr><td>' + s.name + '</td><td>' + s.q + '</td><td>' + s.each + '</td><td>' + sm + '</td><td>' + pct + '%</td></tr>';
+        });
+        html += '<tr class="sg_sa2_total_row"><td>एकूण</td><td>' + totalQ + '</td><td>-</td><td>' + totalM + '</td><td>100%</td></tr>';
+        html += '</tbody></table></div>';
+
+        // 3. Content Area-wise Table
+        var areaMap = groupBy(function (it) { return it.area; });
+        var areaOrder = ['गद्य', 'पद्य', 'भाषिक कौशल्य'];
+        html += '<div class="sg_sa2_bp_title">3. घटक क्षेत्रनिहाय भारांश (Content Area-wise Weightage)</div>';
+        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table"><thead><tr>' +
+          '<th>घटक क्षेत्र</th><th>1 गुण</th><th>2 गुण</th><th>4 गुण</th><th>एकूण प्रश्न</th><th>एकूण गुण</th>' +
+          '</tr></thead><tbody>';
+        areaOrder.forEach(function (a) {
+          var rec = areaMap[a] || { q: 0, m: 0, m1: 0, m2: 0, m4: 0 };
+          html += '<tr><td>' + a + '</td><td>' + rec.m1 + '</td><td>' + rec.m2 + '</td><td>' + rec.m4 + '</td><td>' + rec.q + '</td><td>' + rec.m + '</td></tr>';
+        });
+        html += '<tr class="sg_sa2_total_row"><td>एकूण</td><td>' + (p.mcq.length + p.fib.length + p.vsa.length) + '</td><td>' + p.sa.length + '</td><td>' + p.la.length + '</td><td>' + totalQ + '</td><td>' + totalM + '</td></tr>';
+        html += '</tbody></table></div>';
+
+        // 4. Objective-wise Table
+        var objMap = groupBy(function (it) { return it.obj; });
+        var objOrder = ['ज्ञान', 'आकलन', 'उपयोजन', 'प्रशंसा'];
+        html += '<div class="sg_sa2_bp_title">4. उद्दिष्टनिहाय भारांश (Objective-wise Weightage)</div>';
+        html += '<div class="sg_sa2_table_wrap"><table class="sg_sa2_table"><thead><tr>' +
+          '<th>उद्दिष्ट</th><th>प्रश्न संख्या</th><th>एकूण गुण</th><th>टक्केवारी</th>' +
+          '</tr></thead><tbody>';
+        objOrder.forEach(function (o) {
+          var rec = objMap[o] || { q: 0, m: 0 };
+          var pct = Math.round((rec.m / totalM) * 100);
+          html += '<tr><td>' + o + '</td><td>' + rec.q + '</td><td>' + rec.m + '</td><td>' + pct + '%</td></tr>';
+        });
+        html += '<tr class="sg_sa2_total_row"><td>एकूण</td><td>' + totalQ + '</td><td>' + totalM + '</td><td>100%</td></tr>';
+        html += '</tbody></table></div>';
+
+        html += '<div class="sg_sa2_watermark_preview">SmartGuruji</div>';
+        return html;
       }
 
-      /* ============================================================
-         UNIVERSAL CLEAN PRINT / SAVE PDF (SAMSUNG BROWSER & IFRAME FIX)
-         Opens isolated document containing ONLY the paper (zero homepage/tabs/links)
-         with minimum 5mm A4 margins, ~10mm answer lines & bottom-right SmartGuruji watermark.
-         ============================================================ */
-      function sgPrintCleanPDF() {
-        const sheetHTML = document.getElementById('sg_sa2_output_sheet').innerHTML;
-        const examTitle = document.getElementById('sg_sa2_exam_input').value || 'SA-2_Marathi_Class7';
+      function render() {
+        var out = document.getElementById('sg_sa2_paper_output');
+        if (!state.paper) return;
+        if (state.view === 'qp') {
+          out.innerHTML = renderQuestionPaper(false);
+        } else if (state.view === 'qca') {
+          out.innerHTML = renderQuestionPaper(true);
+        } else if (state.view === 'ak') {
+          out.innerHTML = renderAnswerKey();
+        } else {
+          out.innerHTML = renderBlueprint();
+        }
+      }
 
-        const printDocHTML =
-          '<!DOCTYPE html>' +
-          '<html lang="mr"><head><meta charset="UTF-8">' +
-          '<meta name="viewport" content="width=device-width, initial-scale=1.0">' +
-          '<title>' + sgEsc(examTitle) + ' - SmartGuruji</title>' +
-          '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">' +
+      /* =====================================================================
+         UNIVERSAL CROSS-BROWSER PDF / PRINT ENGINE
+         Fixes Samsung Internet & Embedded Website Save-as-PDF Issue
+         Opens a clean standalone Blob HTML page containing ONLY the paper.
+         ===================================================================== */
+      function buildStandalonePrintHTML() {
+        var paperContent = document.getElementById('sg_sa2_paper_output').innerHTML;
+        var h = getHeaderData();
+        return '<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"/>' +
+          '<meta name="viewport" content="width=device-width, initial-scale=1.0"/>' +
+          '<title>' + esc(h.exam) + ' - इयत्ता 7वी मराठी</title>' +
+          '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet"/>' +
           '<style>' +
-            '@page { size: A4 portrait; margin: 5mm; }' +
-            '* { box-sizing: border-box; }' +
-            'html, body { margin: 0; padding: 0; background: #ffffff; color: #000000; font-family: "Noto Sans Devanagari", "Segoe UI", Roboto, sans-serif; font-size: 10pt; line-height: 1.38; }' +
-            '.sg_p_bar { background: #1e3a8a; color: #ffffff; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }' +
-            '.sg_p_bar button { background: #10b981; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }' +
-            '.sg_p_bar button.sg_p_close { background: #ef4444; }' +
-            '.sg_p_border { position: fixed; top: 0; left: 0; right: 0; bottom: 0; border: 1.5px solid #000000; pointer-events: none; z-index: 9998; display: none; }' +
-            '.sg_p_wm { position: fixed; bottom: 1.5mm; right: 3mm; font-family: Arial, sans-serif; font-size: 8pt; font-weight: 700; color: #555555; background: #ffffff; padding: 1px 5px; letter-spacing: 0.5px; z-index: 10000; }' +
-            '.sg_p_wrap { padding: 3mm 4mm 8mm 4mm; max-width: 210mm; margin: 0 auto; }' +
-            '.sg_sa2_watermark_screen { display: none !important; }' +
-            '.sg_sa2_exam_header { border: 1.5px solid #000000; padding: 6px 10px; margin-bottom: 8px; text-align: center; }' +
-            '.sg_sa2_school_title { font-size: 13pt; font-weight: 800; margin-bottom: 2px; }' +
-            '.sg_sa2_exam_title { font-size: 11pt; font-weight: 700; margin-bottom: 4px; }' +
-            '.sg_sa2_meta_row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; border-top: 1.2px solid #000000; padding-top: 4px; margin-top: 4px; font-size: 9.5pt; font-weight: 600; text-align: left; }' +
-            '.sg_sa2_student_row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; border-top: 1px dashed #333333; padding-top: 5px; margin-top: 4px; font-size: 9.5pt; font-weight: 600; text-align: left; }' +
-            '.sg_sa2_q_section { margin-bottom: 6px; }' +
-            '.sg_sa2_q_sec_title { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; border-bottom: 1.4px solid #000000; padding-bottom: 2px; margin: 6px 0 4px 0; font-size: 10.4pt; font-weight: 800; page-break-after: avoid; break-after: avoid; }' +
-            '.sg_sa2_q_sec_marks { white-space: nowrap; }' +
-            '.sg_sa2_q_block, .sg_sa2_ak_item { margin-bottom: 5px; page-break-inside: avoid; break-inside: avoid; }' +
-            '.sg_sa2_q_text { font-size: 9.8pt; margin: 0 0 2px 0; }' +
-            '.sg_sa2_q_num { font-weight: 800; margin-right: 3px; }' +
-            '.sg_sa2_svg_wrap { margin: 4px 0 5px 14px; padding: 4px; border: 1px solid #000000; display: inline-block; max-width: 100%; }' +
-            '.sg_sa2_svg_wrap svg { display: block; max-width: 100%; height: auto; }' +
-            '.sg_sa2_mcq_grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; padding-left: 16px; font-size: 9.6pt; }' +
-            '.sg_sa2_ans_mcq_line { margin: 3px 0 5px 16px; font-size: 9.4pt; font-weight: 600; }' +
-            '.sg_sa2_ans_lines_box { margin: 2px 0 5px 14px; }' +
-            '.sg_sa2_ruled_line { height: 9.5mm; border-bottom: 1px dotted #000000; width: 100%; }' +
-            '.sg_sa2_ak_item { padding-bottom: 4px; border-bottom: 1px dashed #666666; }' +
-            '.sg_sa2_ak_q { font-weight: 700; font-size: 9.6pt; margin-bottom: 2px; }' +
-            '.sg_sa2_ak_a { padding-left: 12px; font-size: 9.6pt; }' +
-            '.sg_sa2_bp_heading { font-size: 10.2pt; font-weight: 800; margin: 9px 0 4px 0; border-left: 3px solid #000000; padding-left: 6px; }' +
-            '.sg_sa2_table { width: 100%; border-collapse: collapse; font-size: 8.6pt; margin-bottom: 10px; }' +
-            '.sg_sa2_table th { background: #e2e8f0; color: #000000; border: 1px solid #000000; padding: 4px 4px; text-align: center; -webkit-print-color-adjust: exact; print-color-adjust: exact; }' +
-            '.sg_sa2_table td { border: 1px solid #000000; padding: 3.5px 4px; text-align: center; }' +
-            '.sg_sa2_table td.sg_sa2_td_left { text-align: left; font-weight: 600; }' +
-            '.sg_sa2_table tr.sg_sa2_total_row td { font-weight: 800; background: #e2e8f0; }' +
-            '@media print { .sg_p_bar { display: none !important; } .sg_p_border { display: block !important; } .sg_p_wrap { padding: 3mm 4mm 7mm 4mm; max-width: 100%; } }' +
+          '@page { size: A4 portrait; margin: 6mm 7mm; }' +
+          '* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }' +
+          'html, body { margin: 0; padding: 0; background: #ffffff; color: #000000; font-family: "Noto Sans Devanagari", sans-serif; font-size: 10pt; line-height: 1.34; }' +
+          '.sg_top_bar { background: #0f172a; color: #ffffff; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }' +
+          '.sg_top_bar button { font-family: inherit; font-size: 14px; font-weight: 700; padding: 8px 16px; border: none; border-radius: 8px; cursor: pointer; background: #10b981; color: #ffffff; }' +
+          '.sg_print_sheet { border: 1.1pt solid #000000; padding: 4mm 5mm 8mm 5mm; margin: 8px auto; max-width: 210mm; position: relative; background: #ffffff; }' +
+          '.sg_sa2_paper_header { text-align: center; border-bottom: 1.4pt solid #000000; padding-bottom: 5px; margin-bottom: 6px; }' +
+          '.sg_sa2_school_title { font-size: 13pt; font-weight: 800; margin: 0 0 2px 0; }' +
+          '.sg_sa2_exam_subtitle { font-size: 11pt; font-weight: 700; margin: 0 0 4px 0; }' +
+          '.sg_sa2_meta_grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px 10px; text-align: left; font-size: 9.5pt; font-weight: 600; border-top: 0.7pt dashed #333333; padding-top: 4px; }' +
+          '.sg_sa2_student_info { display: grid; grid-template-columns: 2fr 1fr; gap: 8px; margin-top: 5px; padding: 4px 8px; border: 0.8pt solid #000000; font-size: 9.5pt; font-weight: 600; text-align: left; }' +
+          '.sg_sa2_instructions { font-size: 9.2pt; border: 0.6pt solid #444444; padding: 4px 8px; margin: 5px 0 7px 0; }' +
+          '.sg_sa2_section_head { display: flex; justify-content: space-between; align-items: baseline; background: #f3f4f6; padding: 3px 8px; border-left: 2.8pt solid #000000; margin: 7px 0 5px 0; font-size: 10pt; font-weight: 800; break-after: avoid; page-break-after: avoid; }' +
+          '.sg_sa2_sec_marks { white-space: nowrap; font-size: 9.5pt; }' +
+          '.sg_sa2_q_item { margin-bottom: 5px; break-inside: avoid; page-break-inside: avoid; }' +
+          '.sg_sa2_q_text { font-size: 10pt; font-weight: 600; margin: 0 0 2px 0; }' +
+          '.sg_sa2_passage_box { margin: 3px 0 4px 14px; padding: 5px 8px; border: 0.7pt solid #333333; background: #fafafa; font-size: 9.5pt; }' +
+          '.sg_sa2_options_grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 12px; padding-left: 14px; font-size: 9.6pt; }' +
+          '.sg_sa2_svg_box { margin: 4px 0 4px 14px; max-width: 340px; border: 0.8pt solid #000000; padding: 3px; }' +
+          '.sg_sa2_svg_box svg { width: 100%; height: auto; display: block; }' +
+          '.sg_sa2_lines_wrap { margin: 2px 0 3px 14px; }' +
+          '.sg_sa2_ans_line { height: 8.4mm; border-bottom: 0.7pt dotted #222222; width: 100%; }' +
+          '.sg_sa2_ans_inline { display: flex; align-items: flex-end; gap: 6px; margin: 2px 0 3px 14px; font-size: 9.5pt; font-weight: 600; }' +
+          '.sg_sa2_ans_inline_rule { flex: 1; border-bottom: 0.7pt dotted #222222; height: 6mm; }' +
+          '.sg_sa2_ak_item { padding: 4px 8px; margin-bottom: 4px; border-left: 2.5pt solid #000000; background: #f9fafb; break-inside: avoid; page-break-inside: avoid; }' +
+          '.sg_sa2_ak_q { font-weight: 700; margin-bottom: 2px; }' +
+          '.sg_sa2_ak_a { font-weight: 600; }' +
+          '.sg_sa2_bp_title { font-size: 10.5pt; font-weight: 800; margin: 8px 0 4px 0; break-after: avoid; }' +
+          '.sg_sa2_table_wrap { margin-bottom: 8px; }' +
+          '.sg_sa2_table { width: 100%; border-collapse: collapse; font-size: 9.2pt; }' +
+          '.sg_sa2_table th, .sg_sa2_table td { border: 0.7pt solid #000000; padding: 3px 6px; text-align: left; }' +
+          '.sg_sa2_table th { background: #e5e7eb; color: #000000; font-weight: 700; }' +
+          '.sg_sa2_table tr.sg_sa2_total_row td { background: #f3f4f6; font-weight: 800; }' +
+          '.sg_sa2_watermark_preview { display: none; }' +
+          '.sg_fixed_watermark { position: fixed; bottom: 2mm; right: 4mm; font-size: 8pt; font-weight: 700; color: #666666; letter-spacing: 0.4px; }' +
+          '@media print { .sg_top_bar { display: none !important; } .sg_print_sheet { margin: 0; max-width: 100%; } }' +
           '</style></head><body>' +
-          '<div class="sg_p_bar">' +
-            '<span>प्रिंट / Save as PDF साठी तयार पान (SmartGuruji)</span>' +
-            '<div><button type="button" onclick="window.print()">प्रिंट / PDF सेव्ह करा</button> ' +
-            '<button type="button" class="sg_p_close" onclick="window.close()">बंद करा</button></div>' +
+          '<div class="sg_top_bar">' +
+          '<span>स्वच्छ A4 PDF तयार आहे (Samsung व सर्व ब्राउझरसाठी)</span>' +
+          '<button type="button" onclick="window.print()">प्रिंट / PDF सेव्ह करा</button>' +
           '</div>' +
-          '<div class="sg_p_border"></div>' +
-          '<div class="sg_p_wm">SmartGuruji</div>' +
-          '<div class="sg_p_wrap">' + sheetHTML + '</div>' +
-          '<script>window.onload=function(){setTimeout(function(){window.print();},450);};<\/script>' +
+          '<div class="sg_print_sheet">' + paperContent + '</div>' +
+          '<div class="sg_fixed_watermark">SmartGuruji</div>' +
+          '<script>' +
+          'function sgDoPrint(){ setTimeout(function(){ window.focus(); window.print(); }, 350); }' +
+          'if (document.fonts && document.fonts.ready) { document.fonts.ready.then(sgDoPrint); } else { window.onload = sgDoPrint; }' +
+          '<\/script>' +
           '</body></html>';
+      }
 
-        const printWin = window.open('', '_blank');
-        if (printWin && printWin.document) {
-          printWin.document.open();
-          printWin.document.write(printDocHTML);
-          printWin.document.close();
-          printWin.focus();
-          return;
+      function handlePrint() {
+        var printHTML = buildStandalonePrintHTML();
+
+        // Strategy 1: Standalone Blob URL in new tab (fixes Samsung Internet & embedded iframes)
+        try {
+          var blob = new Blob([printHTML], { type: 'text/html;charset=utf-8' });
+          var blobUrl = URL.createObjectURL(blob);
+          var win = window.open(blobUrl, '_blank');
+          if (win) {
+            setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 60000);
+            return;
+          }
+        } catch (e) {
+          // Fall through to Strategy 2
         }
 
-        const oldFrame = document.getElementById('sg_sa2_print_iframe');
-        if (oldFrame) oldFrame.remove();
-        const iframe = document.createElement('iframe');
-        iframe.id = 'sg_sa2_print_iframe';
-        iframe.style.position = 'fixed';
-        iframe.style.right = '0';
-        iframe.style.bottom = '0';
-        iframe.style.width = '0';
-        iframe.style.height = '0';
-        iframe.style.border = '0';
-        document.body.appendChild(iframe);
+        // Strategy 2: Hidden isolated iframe fallback (if popups are blocked)
+        try {
+          var oldFrame = document.getElementById('sg_sa2_print_iframe');
+          if (oldFrame) oldFrame.parentNode.removeChild(oldFrame);
 
-        const doc = iframe.contentWindow || iframe.contentDocument;
-        const iDoc = doc.document || doc;
-        iDoc.open();
-        iDoc.write(printDocHTML);
-        iDoc.close();
-        setTimeout(function () {
-          try {
+          var iframe = document.createElement('iframe');
+          iframe.id = 'sg_sa2_print_iframe';
+          iframe.style.position = 'fixed';
+          iframe.style.right = '0';
+          iframe.style.bottom = '0';
+          iframe.style.width = '0';
+          iframe.style.height = '0';
+          iframe.style.border = '0';
+          document.body.appendChild(iframe);
+
+          var doc = iframe.contentWindow.document;
+          doc.open();
+          doc.write(printHTML);
+          doc.close();
+          setTimeout(function () {
             iframe.contentWindow.focus();
             iframe.contentWindow.print();
-          } catch (e) {
-            window.print();
-          }
-        }, 500);
+          }, 450);
+        } catch (err) {
+          // Strategy 3: Direct print fallback
+          window.print();
+        }
       }
 
-      /* ============================================================
+      /* =====================================================================
          EVENT LISTENERS
-         ============================================================ */
-      const root = document.getElementById('sg_sa2_sci7_root');
-
-      root.querySelectorAll('.sg_sa2_marks_btn').forEach(function (btn) {
+         ===================================================================== */
+      var markBtns = document.querySelectorAll('#sg_sa2_sci7_root .sg_sa2_mark_btn');
+      markBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          const selected = parseInt(btn.getAttribute('data-marks'), 10);
-          if (selected === sgState.marks) return;
-          sgState.marks = selected;
-
-          root.querySelectorAll('.sg_sa2_marks_btn').forEach(function (b) {
-            b.classList.remove('sg_sa2_active');
-          });
+          markBtns.forEach(function (b) { b.classList.remove('sg_sa2_active'); });
           btn.classList.add('sg_sa2_active');
-
-          document.getElementById('sg_sa2_time_input').value = SG_CONFIGS[selected].defaultTime;
-          sgGeneratePaper();
+          state.marks = parseInt(btn.getAttribute('data-marks'), 10);
+          document.getElementById('sg_sa2_time').value = CONFIGS[state.marks].time;
+          generatePaper();
         });
       });
 
-      root.querySelectorAll('.sg_sa2_tab_btn').forEach(function (btn) {
+      var tabBtns = document.querySelectorAll('#sg_sa2_sci7_root .sg_sa2_tab_btn');
+      tabBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          sgState.activeTab = btn.getAttribute('data-tab');
-          root.querySelectorAll('.sg_sa2_tab_btn').forEach(function (b) {
-            b.classList.remove('sg_sa2_active');
-          });
+          tabBtns.forEach(function (b) { b.classList.remove('sg_sa2_active'); });
           btn.classList.add('sg_sa2_active');
-          sgRender();
+          state.view = btn.getAttribute('data-view');
+          render();
         });
       });
 
-      [
-        'sg_sa2_school_input',
-        'sg_sa2_exam_input',
-        'sg_sa2_year_input',
-        'sg_sa2_date_input',
-        'sg_sa2_time_input'
-      ].forEach(function (id) {
-        document.getElementById(id).addEventListener('input', sgRender);
+      ['sg_sa2_school', 'sg_sa2_exam', 'sg_sa2_year', 'sg_sa2_date', 'sg_sa2_time'].forEach(function (id) {
+        document.getElementById(id).addEventListener('input', render);
       });
 
-      document.getElementById('sg_sa2_btn_generate').addEventListener('click', sgGeneratePaper);
-      document.getElementById('sg_sa2_btn_print').addEventListener('click', sgPrintCleanPDF);
+      document.getElementById('sg_sa2_btn_generate').addEventListener('click', generatePaper);
+      document.getElementById('sg_sa2_btn_print').addEventListener('click', handlePrint);
 
-      sgGeneratePaper();
+      // Initial Generation (40 Marks exact Blueprint default)
+      generatePaper();
     })();
   </script>
 </body>
